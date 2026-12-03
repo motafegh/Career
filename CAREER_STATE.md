@@ -2,7 +2,7 @@
 
 **Owner:** Ali Rajabi  
 **Status:** Sole owner of live Career position  
-**Last updated:** 2026-12-03 — bounded evidence-to-applications milestone delivered privately; owner review and source/feasibility gates remain
+**Last updated:** 2026-12-03 — verified application-readiness milestone; Sahab/Punez review drafts, alternatives and Basalam reserve
 **Update rule:** Change only after a material career event, formal review, or explicit durable Career decision
 
 ## 1. Current position
@@ -20,9 +20,9 @@
 | E2 / positioning state | Repository-side correction materially complete; remaining GitHub UI/account work **incomplete and deferred**, to be addressed when materially useful |
 | Active market lane | **Iran only for current operating focus**; international routes remain deferred, not rejected |
 | New-discovery sources | **Jobinja + e-estekhdam + IranEstekhdam + JobVision** as current primary public discovery sources; direct Jabama careers retained as supplementary direct-employer watch |
-| Application state | Two private review drafts prepared (Basalam Product Builder and AI Engineering internship); employer-domain JDs/forms retrieved, trusted route and practical feasibility require confirmation; no deadline verified. Other leads unverified. No submission/contact or private draft publication. |
+| Application state | Sahab Junior Python employer form verified; separate platform deadline 2027-01-04. Punez AI junior native Quera vacancy and matching business site verified; private drafts for both prepared. Synapse/Dropp conditional alternatives; authenticated Quera submission untested. Basalam both drafts reserve. Feasibility/owner authorization pending; no submission/contact. |
 | Workload | Existing safe ceiling retained; **permanent weekly hours and split open**. No second primary route; no reinstatement of expired percentages. |
-| Next scheduled checkpoint | Owner review of private application package and trusted-route/feasibility decision; optional standalone practical checkpoint; missing native-source lane coverage. |
+| Next scheduled checkpoint | Owner review of Sahab/Punez private drafts, practical eligibility and current-route check; optional standalone checkpoint. |
 
 ## 2. Cycle closeouts
 
@@ -115,13 +115,15 @@ The published project comparison and evidence limits are recorded in the [reconc
 
 Titles remain secondary to responsibilities, mentorship, access and day-one ownership stretch.
 
-## 6. Market evidence — targeted December 3 revalidation; prior broader refresh November 6
+## 6. Market evidence — December 3 verified application readiness
 
-**December 3:** [Basalam employer careers index](https://join.basalam.com/) and linked Product Builder JD/application form were retrieved. Existing [claim audit](tracking/research/2026-10-19_BASALAM_PRODUCT_BUILDER_INTERNSHIP_CLAIM_AUDIT.md), [job record](market/jobs/BASALAM_PRODUCT_BUILDER_INTERNSHIP.md) and [package](market/2026-10-19_BASALAM_PRODUCT_BUILDER_APPLICATION_PACKAGE.md) updated. No posting date or current work location/mode established. Private feasibility and owner approval remain pending. No contact or submission. This does not establish a broader current market picture; R6 remains open.
+**Latest bounded pass:** [readiness review](tracking/CAREER_REVIEW_LOG.md#2026-12-03--verified-application-readiness-milestone). [Sahab](market/jobs/SAHAB_SAHABINO_JUNIOR_PYTHON_DEVELOPER.md) full employer JD/form retrieved; separate IranEstekhdam deadline January 4, 2027, not employer-form confirmed. [Punez](market/jobs/PUNEZ_AI_JUNIOR_BACKEND_DEVELOPER.md) native dated Quera listing, no visible closure and matching company site. Synapse and Dropp likewise native dated listings with consistent corporate sites; authenticated application acceptance not tested. No confirmed deadlines for Quera roles. This is a bounded first-role shortlist, not full market prevalence evidence. Basalam is reserve pending trusted independent employer-linked route and practical location requirements.
+
+**Earlier December 3 pass (superseded for application priority):** [Basalam employer careers index](https://join.basalam.com/) and linked Product Builder JD/application form were retrieved. Existing [claim audit](tracking/research/2026-10-19_BASALAM_PRODUCT_BUILDER_INTERNSHIP_CLAIM_AUDIT.md), [job record](market/jobs/BASALAM_PRODUCT_BUILDER_INTERNSHIP.md) and [package](market/2026-10-19_BASALAM_PRODUCT_BUILDER_APPLICATION_PACKAGE.md) updated. No posting date or current work location/mode established. Private feasibility and owner approval remain pending. No contact or submission. This does not establish a broader current market picture; R6 remains open.
 
 **Latest dated revalidation:** `tracking/research/2026-11-06_IRAN_JOB_MARKET_REVALIDATION.md`.
 
-The November 6 pass attempted fresh Persian/English discovery through the four approved platforms. Public generic pages were accessible but job detail access and freshness were unreliable (some pages reflected August 2026 crawls). **No new role was promoted to APPLICATION_TRACK from title-only or cached evidence.** The one strong new dated lead is **Sahab — Junior Python Developer (Sahabino)**, announced November 5 through IranEstekhdam's Tehran channel; native JD and application status must still be resolved. BennuAi AI Internship is a lower-confidence title-only signal whose purported freshness could not be trusted.
+The November 6 pass attempted fresh Persian/English discovery through the four approved platforms. Public generic pages were accessible but job detail access and freshness were unreliable (some pages reflected August 2026 crawls). **No new role was promoted to APPLICATION_TRACK from title-only or cached evidence.** The one strong new dated lead is **Sahab — Junior Python Developer (Sahabino)**, announced November 5 through IranEstekhdam's Tehran channel; native JD and application status were unresolved at that time; superseded by the latest December 3 employer form retrieval. BennuAi AI Internship is a lower-confidence title-only signal whose purported freshness could not be trusted.
 
 **All four October application packages are reusable, not November-open verified.** Preserve submitted/not-submitted distinctions; failed page retrieval is not proof the job closed. The November 17 cycle has closed; actual employer-side submission remains a priority during reconciliation.
 
@@ -169,49 +171,15 @@ No capability level changes follow from these market refreshes.
 
 The durable serious-vacancy layer is `market/jobs/`: application-track, serious-hold and later interview-stage roles receive their own canonical record; ordinary discovery/reject/weak-hold results remain in dated refresh evidence.
 
-## 7. Historical candidate priorities — fresh checks required
+## 7. Current application review priorities
 
-**December 3 qualification:** Basalam alone has reverified employer-page listing/form and is prepared for owner review, not submitted. Other October application materials retain the November 6 freshness limitation. Check native status again before any submission. All other October roles need the same freshness discipline; Sahab Junior Python is a new LEAD_ONLY, not an admitted serious-job record.
+1. **Sahab — Junior Python Developer (Sahabino)**: [public-safe record](market/jobs/SAHAB_SAHABINO_JUNIOR_PYTHON_DEVELOPER.md). Exact employer form retrieved; separate board deadline 2027-01-04. Strong mentoring value, technical stretch; private review and feasibility pending.
+2. **Punez AI — Junior Back-end Developer**: [public-safe record](market/jobs/PUNEZ_AI_JUNIOR_BACKEND_DEVELOPER.md). Native Quera route, no experience requirement, basic Python advantageous; credible entry fit. Private review and feasibility pending.
+3. **Synapse — ML Intern** and **Dropp — DevOps Intern**: conditional alternatives, native Quera dated listings and matching employer sites; personal notebook/data and Docker/network readiness respectively need verification. No authenticated submission tested.
+4. **Basalam Product Builder and AI Engineering**: reserve only; independent trusted route and practical work location/mode not established. No upload.
+5. **Hermes junior infrastructure** and **Alin software support**: hold; operational or SQL/access gaps.
 
-### Submission-ready application track
-
-1. **Rahyab Baryar Sana — AI Specialist**
-   - responsibility fit: STRONG
-   - professional transfer: STRONG
-   - technical/claim fit: DEFENSIBLE STRETCH
-   - submission-ready public-safe tailored template exists
-   - canonical job record exists
-   - current decision: **APPLICATION TRACK**
-   - next: complete private submission fields and actually submit
-
-2. **Helman — AI / Software Development & AI Automation**
-   - responsibility fit: VERY STRONG
-   - professional transfer: VERY STRONG
-   - AI-assisted-engineering/process fit: VERY STRONG
-   - technical substrate: DEFENSIBLE STRETCH, especially database/full-stack/deployment/n8n ownership
-   - employer explicitly does not require years of programming experience and explicitly values code understanding/modification around AI-assisted development
-   - claim audit: complete
-   - submission-ready public-safe tailored template: complete
-   - canonical job record exists
-   - current decision: **APPLICATION TRACK**
-   - next: complete private application fields and submit while the vacancy remains current
-
-3. **Tejarat Hooshmand Sharif — AI & Software Engineering Intern**
-   - technical substrate: STRONG for the stated entry level
-   - mentorship/feedback structure: VERY STRONG
-   - first-role learning / ownership-growth value: VERY STRONG
-   - claim/fit audit: complete
-   - submission-ready public-safe tailored template: complete
-   - canonical job record exists
-   - current decision: **APPLICATION TRACK**, subject to private schedule/compensation feasibility
-   - next: resolve private feasibility and submit if acceptable
-
-4. **Basalam / SalamPay — Product Builder Intern**
-   - employer listing and application form reverified December 3; no posting-date/current-location claim
-   - strong transferable responsibility fit, credible bounded technical literacy
-   - refreshed claim audit, package and job record
-   - decision: **REVIEW READY**, conditional on private feasibility and owner approval
-   - next: review package, confirm role interest, practical work location/mode, schedule and compensation; no contact or submission without separate authorization
+Prior Rahyab, Helman and Tejarat Hooshmand application packages retained as historical prepared materials, not verified open; recheck before use. Other older leads below remain historical unless expressly revalidated.
 
 ### Native-JD resolution / active hold queue
 
@@ -270,11 +238,11 @@ No application is considered submitted until actually submitted and privately ev
 
 ## 9. Exact next Career action
 
-> **Review the private evidence-to-applications package delivered in conversation (public-safe outcome in [Career review log](tracking/CAREER_REVIEW_LOG.md#2026-12-03--bounded-evidence-to-applications-milestone)). Choose role interest and confirm trusted employer route, current availability and private feasibility before separately authorizing any application. Optional self-run offline checkpoint may be chosen or deferred; no task assigned to AegisLab. Close primary-source automation/integration and defensive-security coverage gaps in a subsequent bounded search; do not treat secondary listings as confirmed-open. AI Security Automation Engineer is the long-term direction, with broad first-role lanes; existing canonical CV, permanent weekly hours, project roles and capability levels unchanged. No submission/contact or successor cycle activation.**
+> **Review the private application-readiness package and two CV drafts delivered in conversation (public-safe outcome in [review log](tracking/CAREER_REVIEW_LOG.md#2026-12-03--verified-application-readiness-milestone)). Choose Sahab/Punez or both, confirm role interest, private location/schedule and technical selection feasibility, re-open current route before separately authorizing any application. Synapse/Dropp remain alternatives. Basalam stays reserve until trust and practical location gates pass. No submission/contact, private draft publication, new project assignment, canonical CV change or permanent hours change. Optional standalone learner checkpoint remains optional. No automatic capability or strategy promotion.**
 
 ## 10. Next review triggers
 
-- Owner's private review/feasibility and trusted-route decision for the two drafts (no submission or employer contact authorized).
+- Owner's private review/feasibility and current-route decision for Sahab/Punez (no submission or employer contact authorized).
 - R4/R6/R7 remaining reconciliation decisions; missing primary-source lane coverage; permanent weekly hours only by explicit owner decision.
 - Personally executed changed-case/diagnosis and delayed recall in AegisLab or bounded ownership case in UpgradePilot.
 - Material employer feedback, project, workload or capability evidence.
