@@ -11,3 +11,7 @@
 ## Fit and boundaries
 
 Strong apparent entry fit through prior business/process responsibilities, guided AI output review, problem definition, historical data/ML context and guided Python reasoning. Independent implementation and SQL not established. No claim of professional AI sales software delivery. See [December 3 capability review](../../tracking/2026-12-03_BOUNDED_PERSONAL_CAPABILITY_REVIEW.md). Private draft and interview preparation delivered only in conversation. Next: owner review, on-site/schedule/role feasibility, re-open native Quera listing, separately authorize any application. Do not mark submitted without evidence.
+
+## 2026-12-03 — Material-change recheck
+
+Native listing wxwjk retrieved again: dated 1405/9/11, no visible closure, resume/sign-in controls and no prior work-experience gate unchanged. **Schedule unresolved:** header explicitly full-time; detailed JD says full- or part-time, on-site Tehran. Neither part-time availability nor authenticated acceptance was tested. No deadline shown. Candidate-owned practice and revised private materials prepared; no candidate result, new skill claim, contact or submission. Owner must confirm practical terms and recheck route before any separately authorized application.
