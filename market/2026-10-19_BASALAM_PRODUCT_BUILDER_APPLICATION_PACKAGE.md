@@ -1,9 +1,9 @@
 # Basalam / SalamPay — Product Builder Application Package
 
-**Prepared:** 2026-10-19  
+**Prepared:** 2026-10-19; refreshed 2026-12-03  
 **Vacancy:** Product Builder Intern / کارآموز Product Builder  
-**Source:** Basalam direct careers page  
-**Status:** Submission-ready public-safe tailored template; private contact/location/application fields must be completed outside the public Career repository before actual submission  
+**Source:** [Basalam direct careers page](https://join.basalam.com/influence-as/%DA%A9%D8%A7%D8%B1%D8%A2%D9%85%D9%88%D8%B2-product-builder/)  
+**Status:** REVIEW READY ONLY — native listing/form reverified 2026-12-03; practical feasibility and owner approval pending; not submitted
 **Claim authority:** `ALI_RAJABI_MASTER_CV.md` + `../tracking/research/2026-10-19_BASALAM_PRODUCT_BUILDER_INTERNSHIP_CLAIM_AUDIT.md`
 
 ---
@@ -53,13 +53,21 @@ Repository: https://github.com/motafegh/jobhunter
 
 ### UpgradePilot — Python Dependency-Update Evidence Tool
 
-**Primary capability-building flagship | 2026–Present**  
+**Maintained engineering portfolio project | 2026–Present**  
 Repository: https://github.com/motafegh/UpgradePilot
 
 - Work with a Python system that investigates dependency-update changes using evidence from GitHub, CI workflows, PyPI, upstream releases and project declarations.
 - Participate materially in evidence boundaries, product/workspace design, AI integration, architecture choices, scope and trust decisions.
 - Regularly challenge unsupported assumptions, unnecessary complexity and conclusions that exceed the available evidence.
-- Can explain selected current source/test responsibilities, API/system boundaries and important uncertainty/proof limits while broader implementation ownership continues to develop.
+- Has explained selected source/test responsibilities and important evidence limitations with guidance; maintains bounded personal ownership practice, with substantial AI assistance in implementation and testing.
+
+### AegisLab — Defensive Security and Applied AI Learning Lab
+
+**Primary hands-on learning project | 2026–Present**  
+Repository: https://github.com/motafegh/AegisLab
+
+- Personally practiced guided Linux socket, process and journal inspection; reasoned about changed detection cases and reviewed model outputs for unsupported conclusions.
+- Directs learning around secure system operation, evidence-grounded investigations and reliable local AI; the software implementation and many tests are assistant-built. Live operational ownership and independent integration are still developing.
 
 ### Sentinel — ML / Data Research System
 
@@ -115,9 +123,9 @@ Thesis involved 3D rock-core image analysis and neural-network methods for poros
 
 سلام وقت بخیر،
 
-برای موقعیت «Product Builder» رزومه‌ام را ارسال می‌کنم.
+مایلم برای موقعیت کارآموزی «Product Builder» درخواست همکاری بدهم.
 
-بخش مهمی از سابقه حرفه‌ای من حول حل مسائل مبهم و واقعی کسب‌وکار شکل گرفته است؛ از پیدا کردن ریشه مسئله و هماهنگ‌کردن ذی‌نفعان مختلف تا تبدیل نیازها به اقدام‌های مشخص و پیگیری نتیجه. در مسیر فنی فعلی نیز این تجربه را با Python، ابزارها و سیستم‌های مبتنی بر AI/LLM، APIها، Git، تست و اعتبارسنجی و مستندسازی فنی ترکیب کرده‌ام.
+بخش مهمی از سابقه حرفه‌ای من حول حل مسائل مبهم و واقعی کسب‌وکار شکل گرفته است؛ از پیدا کردن ریشه مسئله و هماهنگ‌کردن ذی‌نفعان مختلف تا تبدیل نیازها به اقدام‌های مشخص و پیگیری نتیجه. در مسیر فنی فعلی، در پروژه‌های شخصی با کمک ابزارهای هوش مصنوعی روی تعریف مسئله، بررسی خروجی‌ها، مستندسازی و یادگیری مفاهیم Python، API، Git و اعتبارسنجی کار می‌کنم.
 
 در پروژه‌های فعلی بیش از هر چیز روی این تمرکز دارم که ابتدا مسئله درست فهمیده شود، فرض‌ها و محدودیت‌ها شفاف باشند، راه‌حل از شواهد و نیاز واقعی جلوتر نرود و خروجی نهایی واقعاً برای کاربر یا تصمیم موردنظر مفید باشد. به همین دلیل ترکیب نگاه محصولی، حل مسئله، سواد فنی و همکاری نزدیک با تیم‌های مهندسی و بیزینس در این موقعیت برایم بسیار مرتبط است.
 
@@ -128,6 +136,10 @@ Ali Rajabi
 
 ---
 
+## Review gate (internal, not employer-facing)
+
+Owner review first: confirm interest in an internship/product role alongside the security learning direction, practical work location/mode and schedule/compensation feasibility; privately complete form fields and a CV copy. The employer page displays a CV upload/application form; no successful submission was tested. KPI/OKR, product analytics and professional agile software-team experience are not claimed. A product role is a first-employment option, not a change to the long-term specialization. No contact or submission without separate authorization.
+
 ## Private completion checklist before submission
 
 Keep these facts outside the public repository and fill them only in the actual submission copy/form:
@@ -135,7 +147,7 @@ Keep these facts outside the public repository and fill them only in the actual 
 - professional email;
 - phone number;
 - current city/location wording;
-- practical onsite/Qom feasibility;
+- confirm current work location/mode with the listing and personal feasibility (October Qom/onsite indication not independently reverified);
 - LinkedIn URL if used;
 - verified exact dates/institution details only where required;
 - any private compensation/availability information.
