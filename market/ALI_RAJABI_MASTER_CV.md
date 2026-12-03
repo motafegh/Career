@@ -2,7 +2,7 @@
 
 **Positioning:** Junior Software Engineer | Python, Data & Applied AI  
 **Status:** Working master CV — public-safe, evidence-bounded, and intended for role-specific tailoring  
-**Last updated:** 2026-09-27 — reconstructed from the current Career profile, portfolio, and claim boundaries
+**Last updated:** 2026-12-03 — limited project-role and claim-recency correction; broader positioning review remains R7
 
 > This is the canonical Career-repository source for CV content. Create a tailored application copy only for a real vacancy. Do not turn unresolved dates, titles, access facts, or technical exposure into invented precision.
 
@@ -21,7 +21,7 @@ Career-transition candidate combining substantial prior operational and executiv
 
 Holds a Master's degree in Petroleum Engineering from the University of Tehran; the thesis used 3D rock-core image analysis and neural-network methods to study pore structure and predict porosity/permeability. Current technical development is centered on Python applications, data/evidence handling, testing and debugging, APIs, AI-assisted engineering, and increasingly defensible ownership of technical work.
 
-Uses AI extensively for engineering and research while keeping authorship, verification, and capability boundaries explicit. Current portfolio includes UpgradePilot as the primary capability-building flagship, JobHunter as an AI-directed applied-AI product, and Sentinel as an ML/data/security research asset.
+Uses AI extensively for engineering and research while keeping authorship, verification, and capability boundaries explicit. Current portfolio includes AegisLab as the primary hands-on learning project, UpgradePilot as a maintained engineering portfolio project with targeted ownership practice, JobHunter as an AI-directed applied-AI product, and Sentinel as an ML/data/security research asset.
 
 ## Technical Capabilities and Exposure
 
@@ -46,15 +46,23 @@ Uses AI extensively for engineering and research while keeping authorship, verif
 
 ### UpgradePilot — Dependency-Update Evidence Tool
 
-**Primary capability-building flagship | 2026–Present**  
+**Maintained engineering portfolio project | 2026–Present**  
 Repository: https://github.com/motafegh/UpgradePilot
 
 - Directing and learning through development of an installable Python command-line tool for investigating public Python dependency-update pull requests using read-only evidence from GitHub, CI workflows, PyPI, upstream releases, and target-project declarations.
 - Participates materially in evidence-boundary, scope, and architecture challenges, including rejecting case-shaped logic and requiring uncertainty/provenance choices to map to concrete failure modes.
-- Current Career evidence supports bounded source-flow and representative-test understanding in selected UpgradePilot responsibilities; broader implementation ownership remains under active development.
+- Career evidence supports bounded guided source-flow and representative-test understanding in selected assessed UpgradePilot responsibilities; current independent modification, diagnosis and transfer remain unestablished.
 - The repository uses deterministic validation around model-generated semantic candidates so probabilistic interpretation is not treated as source authority, compatibility proof, or automatic merge/safety advice.
 
 **Repository stack/exposure:** Python 3.12, HTTP APIs, GitHub, PyPI, CLI design, GitHub Actions/CI evidence, validation/provenance, local LLM integration.
+
+### AegisLab — Defensive Security and Applied AI Learning Lab
+
+**Primary hands-on learning project | 2026–Present**  
+Repository: https://github.com/motafegh/AegisLab
+
+- Personally practiced guided Linux socket, process and journal inspection; reasoned about detection cases and reviewed AI output for unsupported claims.
+- Learning through defensive system operation, evidence handling, local AI and evaluation; software development and many tests are assistant-built. No independent operational or security-engineering ownership claimed.
 
 ### JobHunter — Local Career-Intelligence & Applied-AI Product
 
