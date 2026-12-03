@@ -2,14 +2,14 @@
 
 **Owner:** Ali Rajabi  
 **Status:** Sole owner of live Career position  
-**Last updated:** 2026-12-03 — R4 bounded recommendation recorded; owner decision pending; no strategy change
+**Last updated:** 2026-12-03 — bounded evidence-to-applications milestone delivered privately; owner review and source/feasibility gates remain
 **Update rule:** Change only after a material career event, formal review, or explicit durable Career decision
 
 ## 1. Current position
 
 | Field | Current state |
 |---|---|
-| Long-term direction | Anchored-hybrid Python/data/applied-AI engineering with secure/trustworthy engineering as a cross-cutting responsibility and evidence-led adjacent breadth |
+| Long-term direction | **AI Security Automation Engineer** — owner-stated long-term ambition, grounded in Python/software/data/applied AI and defensive systems; not current professional title. |
 | Working identity | **AI-augmented Python/data/ML engineer developing secure engineering capability** |
 | Public broad headline | **Junior Software Engineer \| Python, Data & Applied AI** |
 | Previous cycle | **2026-10-18 through 2026-11-17 — CLOSED; conversion objective unsuccessful on available record; strategic correction required** |
@@ -20,9 +20,9 @@
 | E2 / positioning state | Repository-side correction materially complete; remaining GitHub UI/account work **incomplete and deferred**, to be addressed when materially useful |
 | Active market lane | **Iran only for current operating focus**; international routes remain deferred, not rejected |
 | New-discovery sources | **Jobinja + e-estekhdam + IranEstekhdam + JobVision** as current primary public discovery sources; direct Jabama careers retained as supplementary direct-employer watch |
-| Application state | **Basalam Product Builder** employer careers listing/form reverified 2026-12-03; [review-ready package](market/2026-10-19_BASALAM_PRODUCT_BUILDER_APPLICATION_PACKAGE.md), practical feasibility and owner approval pending; not submitted. Other October/November leads require fresh verification. No confirmed employer feedback; private outcomes unknown. |
+| Application state | Two private review drafts prepared (Basalam Product Builder and AI Engineering internship); employer-domain JDs/forms retrieved, trusted route and practical feasibility require confirmation; no deadline verified. Other leads unverified. No submission/contact or private draft publication. |
 | Workload | Existing safe ceiling retained; **permanent weekly hours and split open**. No second primary route; no reinstatement of expired percentages. |
-| Next scheduled checkpoint | Owner decision on bounded R4 recommendation and proposed seven-day test; Basalam feasibility/review remains open. |
+| Next scheduled checkpoint | Owner review of private application package and trusted-route/feasibility decision; optional standalone practical checkpoint; missing native-source lane coverage. |
 
 ## 2. Cycle closeouts
 
@@ -270,12 +270,12 @@ No application is considered submitted until actually submitted and privately ev
 
 ## 9. Exact next Career action
 
-> **Await owner decision on the [bounded R4 recommendation](tracking/CAREER_REVIEW_LOG.md#2026-12-03--r4-bounded-direction-recommendation-pending-owner-decision): stated long-term AI Security Automation Engineer specialization, broad evidence-bounded first-role lanes and one proposed seven-day capability-to-role test. No strategy adoption or test execution yet. Keep AegisLab as primary hands-on learning and UpgradePilot maintained with bounded ownership practice. Permanent hours remain open. Basalam remains review-ready pending private feasibility and separate authorization; no submission or employer contact.**
+> **Review the private evidence-to-applications package delivered in conversation (public-safe outcome in [Career review log](tracking/CAREER_REVIEW_LOG.md#2026-12-03--bounded-evidence-to-applications-milestone)). Choose role interest and confirm trusted employer route, current availability and private feasibility before separately authorizing any application. Optional self-run offline checkpoint may be chosen or deferred; no task assigned to AegisLab. Close primary-source automation/integration and defensive-security coverage gaps in a subsequent bounded search; do not treat secondary listings as confirmed-open. AI Security Automation Engineer is the long-term direction, with broad first-role lanes; existing canonical CV, permanent weekly hours, project roles and capability levels unchanged. No submission/contact or successor cycle activation.**
 
 ## 10. Next review triggers
 
-- Owner's Basalam review/feasibility decision (no submission or employer contact authorized).
-- R4 direction/identity and subsequent R5/R6 decisions; permanent weekly hours only by explicit owner decision.
+- Owner's private review/feasibility and trusted-route decision for the two drafts (no submission or employer contact authorized).
+- R4/R6/R7 remaining reconciliation decisions; missing primary-source lane coverage; permanent weekly hours only by explicit owner decision.
 - Personally executed changed-case/diagnosis and delayed recall in AegisLab or bounded ownership case in UpgradePilot.
 - Material employer feedback, project, workload or capability evidence.
 - Owner request.
