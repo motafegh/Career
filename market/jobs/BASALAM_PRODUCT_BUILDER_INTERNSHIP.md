@@ -2,7 +2,7 @@
 
 **Canonical serious-vacancy record**  
 **Admitted:** 2026-10-19  
-**Current public-safe status:** `REVIEW_READY_PENDING_PRIVATE_FEASIBILITY_AND_APPROVAL`  
+**Current public-safe status:** `SERIOUS_HOLD` — reserve pending trusted route and practical location verification  
 **Source:** Basalam direct careers page, discovered through IranEstekhdam  
 **Role family:** Technical Product / Product Builder / Problem Solving  
 **Location/work mode:** October listing indicated Qom / onsite; December employer page does not confirm work location/mode; private practicality unresolved
@@ -15,7 +15,7 @@ It is therefore worth preserving independently for application, later employer f
 
 ## Current decision
 
-**REVIEW READY — native employer listing/form reverified December 3; private feasibility and owner approval pending.**
+**RESERVE ONLY — previous employer form retrieval preserved, independent trusted employer-linked route and practical location requirements unestablished. Do not upload personal data.**
 
 Public evidence supports:
 
@@ -92,3 +92,7 @@ Keep contact details, private location/relocation details, compensation, corresp
 - Employer [careers index](https://join.basalam.com/) lists the role and the [linked native JD/form](https://join.basalam.com/influence-as/%DA%A9%D8%A7%D8%B1%D8%A2%D9%85%D9%88%D8%B2-product-builder/) was retrieved. This supersedes November 6 retrieval uncertainty for listing visibility, not proof of a successful submission or a fresh posting date.
 - Refreshed claim audit and existing tailored CV/Persian application note. Role fit is credible at internship level; exact mentorship, location/mode and private feasibility remain unresolved.
 - **Not submitted; no employer contact.** Next: owner reviews the packet and confirms feasibility before any separately authorized submission.
+
+## 2026-12-03 later application-readiness review
+
+Owner directed reserve status for both Basalam drafts. Previously observed unrelated footer links on careers homepage remain a source-integrity concern, not proof of compromise or closure. No independent employer-linked trusted route or current practical work location/mode established in this pass. Private drafts retained; no upload, employer contact or submission. Reopen only when both route trust and location requirements can be confirmed.
