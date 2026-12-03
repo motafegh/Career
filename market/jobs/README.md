@@ -72,7 +72,7 @@ Do not mark `SUBMITTED` until actual submission is privately evidenced.
 
 ## November 2026 freshness rule
 
-The latest market revalidation is `../../tracking/research/2026-11-06_IRAN_JOB_MARKET_REVALIDATION.md`. The original October records below remain **materials/evidence records**, not confirmed-open November vacancies. A failed or blocked attempt to retrieve a job does **not** establish it is closed. Check a current native employer/application surface before an APPLY or SUBMITTED transition.
+The latest market revalidation is `../../tracking/research/2026-11-06_IRAN_JOB_MARKET_REVALIDATION.md`. The original October records below remain **materials/evidence records**, not confirmed-open November vacancies. Basalam alone was reverified at employer-page/form level on December 3; see its dated record. A failed or blocked attempt to retrieve a job does **not** establish it is closed. Check a current native employer/application surface before an APPLY or SUBMITTED transition.
 
 A title-only lead such as Sahab Junior Python Developer must remain in dated market research until its employer-authored JD and fit/access gates are resolved. Do not create a serious-job file merely because its listing is recent.
 
@@ -81,7 +81,7 @@ A title-only lead such as Sahab Junior Python Developer must remain in dated mar
 - `RAHYAB_AI_SPECIALIST.md` — APPLICATION_READY
 - `HELMAN_AI_SOFTWARE_AUTOMATION.md` — APPLICATION_READY
 - `TEJARAT_HOOSHMAND_AI_SOFTWARE_INTERNSHIP.md` — APPLICATION_READY
-- `BASALAM_PRODUCT_BUILDER_INTERNSHIP.md` — APPLICATION_READY_PENDING_PRIVATE_FEASIBILITY
+- `BASALAM_PRODUCT_BUILDER_INTERNSHIP.md` — review ready; employer listing/form reverified 2026-12-03; practical feasibility/approval pending; not submitted
 - `JOOYESHGAR_PARDIS_ERAM_AI_ENGINEER.md` — SERIOUS_HOLD / HIGH-STRETCH
 
 ## Normal workflow
