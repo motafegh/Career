@@ -859,3 +859,13 @@ project repositories
 **Decision:** Close the October 18–November 17 cycle; its recorded market-conversion target was unsuccessful, while technical progress and application preparation remain valuable. See [closeout](../tracking/2026-11-26_CONVERSION_CYCLE_CLOSEOUT.md). Do not infer that no private submission occurred. Recognize AegisLab as active under the November 22 owner decision. Permanent primary learning route, allocation and identity remain open pending R2–R4 and market calibration; retain the 24-hour focused ceiling, not expired percentages. No new project or second permanent primary route. No change to capability depth, external seniority claims, or project-local implementation authority. Preserve historical vacancy evidence; current feasible applications may proceed in parallel after fresh verification.
 
 **Next trigger:** R2 capability/learning evidence review, then R3 project-role/allocation decision; provisional program review December 3, 2026. Live next action in CAREER_STATE.
+
+---
+
+### 2026-12-03 — Bounded R2 review and owner-selected R3 roles
+
+**Trigger:** Owner requested bounded personal capability review with attribution, selected AegisLab hands-on learning and UpgradePilot maintained portfolio with bounded ownership practice, left permanent weekly hours open, authorized preparation of one verified feasible application for review only.
+
+**Evidence:** [Bounded capability review](../tracking/2026-12-03_BOUNDED_PERSONAL_CAPABILITY_REVIEW.md) records project-preserved personal actions/explanations, assistant execution, corrections, recency and unresolved transfer. No new direct assessment or runtime rerun. [Basalam audit](../tracking/research/2026-10-19_BASALAM_PRODUCT_BUILDER_INTERNSHIP_CLAIM_AUDIT.md) records employer listing/form retrieval.
+
+**Decisions:** No D-level promotion. Historical AegisLab prerequisites unavailable until re-established. Adopt qualitative project roles; permanent weekly hours/split open; no new technical project or employment title. R2 bounded review complete, R3 role decision complete with quantitative allocation open. Refresh one existing [Basalam packet](../market/2026-10-19_BASALAM_PRODUCT_BUILDER_APPLICATION_PACKAGE.md); practical eligibility/work-mode/schedule/compensation and owner approval unverified, no employer contact/submission. No broad market or CV/positioning closeout. Keep direction and first-role decision at R4/R6; live continuation in CAREER_STATE.
