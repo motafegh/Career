@@ -1,9 +1,9 @@
 # AegisLab — Career Project Record
 
 **Owner:** Ali Rajabi  
-**Career role:** Reactivated project — primary learning candidate; formal Career classification pending R3  
+**Career role:** Primary hands-on learning project (owner decision, 2026-12-03)  
 **Status:** Active under owner-authorized Core v2 evolution; project-local authority controls execution  
-**Last reviewed:** 2026-11-26 (published-state reconciliation; capability review pending)
+**Last reviewed:** 2026-12-03 — bounded capability review and role adoption
 
 > **November reconciliation:** AegisLab resumed under the owner's [November 22 evolution decision](https://github.com/motafegh/AegisLab/blob/main/docs/proposals/2026-11-22-ai-first-aegislab-evolution-plan.md). The old inactive classification is superseded. See the [Career reconciliation program](../../../plans/2026-11-26_CAREER_AND_PORTFOLIO_RECONCILIATION_PROGRAM.md). The historical evidence below is retained; current personal ownership is not inferred from new implementation.
 
@@ -60,7 +60,7 @@ The retained lesson is to teach infrastructure and security mechanisms around a 
 
 ## 4. Current repository / Ali / AI distinction
 
-The November 26 published state reports a deterministic SSH event-analysis CLI on synthetic evidence, bounded local model inference and validation, inference supervision/fallback, Sigma semantics comparison and 55 tests. The LLM output remains experimental, with semantic usefulness, fresh telemetry and actual operational integration unestablished. The learner has demonstrated guided changed-case reasoning and interpretation; personally running/modifying a case, diagnosing failures and delayed recall remain open. Review [project state](https://github.com/motafegh/AegisLab/blob/main/PROJECT_STATE.md) and [learning ledger](https://github.com/motafegh/AegisLab/blob/main/docs/learning/LEARNING_LEDGER.md) for underlying evidence. This is a candidate for R2, not a D-level decision.
+The November 26 published state reports a deterministic SSH event-analysis CLI on synthetic evidence, bounded local model inference and validation, inference supervision/fallback, Sigma semantics comparison and 55 tests. The LLM output remains experimental, with semantic usefulness, fresh telemetry and actual operational integration unestablished. The learner has demonstrated guided changed-case reasoning and interpretation; personally running/modifying a case, diagnosing failures and delayed recall remain open. Review [project state](https://github.com/motafegh/AegisLab/blob/main/PROJECT_STATE.md) and [learning ledger](https://github.com/motafegh/AegisLab/blob/main/docs/learning/LEARNING_LEDGER.md) for underlying evidence. See the [December 3 bounded review](../../../tracking/2026-12-03_BOUNDED_PERSONAL_CAPABILITY_REVIEW.md) for recent guided inspection, detection reasoning, reported hashing practice and open practical gates. No D-level promotion; pre-return lab learning is unavailable as a current prerequisite.
 
 ### Historical evidence and claim boundary
 
@@ -98,10 +98,10 @@ Specific technical claims require inspection of the preserved evidence and curre
 
 ## 6. Current Career role
 
-AegisLab is active; its project-local Core v2 route replaces the deferred July roadmap. Its formal Career role and durable personal allocation will be decided in R3 after reassessing capability evidence and comparing marginal learning value with UpgradePilot. Do not interpret this record as authorization of two permanent personal flagships.
+AegisLab is active; its project-local Core v2 route replaces the deferred July roadmap. The owner chose AegisLab as the primary hands-on learning route on December 3; permanent weekly hours remain open. No second primary route.
 
-Career-level candidate value: real defensive operations, network/Linux foundations, Python security pipelines, reliable local AI and evaluated agent tooling. Require personal operation, changed-case modification, diagnosis, transfer and useful outcomes before stronger capability or external claims. Safety and scope remain governed in AegisLab; Career does not select its next technical action.
+Career-level value: real defensive operations, network/Linux foundations, Python security pipelines, reliable local AI and evaluated agent tooling. Require personal operation, changed-case modification, diagnosis, transfer and useful outcomes before stronger capability or external claims. Safety and scope remain governed in AegisLab; Career does not select its next technical action.
 
 ## 7. Review trigger
 
-R2 personal evidence reassessment and R3 portfolio decision, or an earlier material evidence change. Preserve historical guided work and assistance limits. No automatic independent security-engineering claim.
+Next learner-owned changed-case operation, diagnosis and delayed recall, or material evidence change. Preserve historical guided work and assistance limits. No automatic independent security-engineering claim.
