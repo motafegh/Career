@@ -280,56 +280,19 @@ This does not claim that these responsibilities are permanently immune to automa
 
 ## 9. Current portfolio strategy
 
-> **2026-11-26 transition notice:** The portfolio allocation described below reflects the last approved strategy, not the current execution facts. AegisLab was reactivated by the owner on November 22. The October–November cycle is closed, and [Career reconciliation](../plans/2026-11-26_CAREER_AND_PORTFOLIO_RECONCILIATION_PROGRAM.md) will decide permanent roles, allocation and strategy at R2–R4/R6. For the live position use [CAREER_STATE](../CAREER_STATE.md) and [portfolio](../portfolio/PROJECT_PORTFOLIO.md). No new long-term specialization or current professional title is adopted by this notice.
+**December 3 owner decision:** AegisLab is the primary hands-on learning project; UpgradePilot is maintained as a portfolio project with bounded personal ownership practice. This is a project-role decision, not a new professional title or final specialization decision. Permanent weekly hours remain open. See [portfolio](../portfolio/PROJECT_PORTFOLIO.md) for role authority and [reconciliation](../plans/2026-11-26_CAREER_AND_PORTFOLIO_RECONCILIATION_PROGRAM.md) for open R4–R9 decisions.
 
-### Primary capability-building flagship
+### Primary hands-on route
 
-UpgradePilot remains the main current vehicle for:
+AegisLab develops defensive system operation, Linux/network/SSH foundations, Python evidence handling and detection, grounded local AI investigation and evaluation. Require personal operation, changed cases, diagnosis, and delayed recall; historical guided lab experience is not current prerequisite mastery. Project-local authorities determine scope and execution.
 
-- Python application engineering;
-- testing and debugging;
-- API and evidence acquisition;
-- data contracts and provenance;
-- dependency and CI reasoning;
-- later persistence, evaluation, ML/AI, and selected operations work;
-- portfolio explanation and ownership defense.
+### Maintained engineering portfolio and targeted ownership
 
-The durable correction is to prevent project sophistication from outrunning Ali's owned source/test/modification/diagnosis evidence. Career should keep converting real project context into stronger understanding, verification, meaningful modification, diagnosis, transfer, and explanation rather than adding another project merely to create breadth. Exact current capability gaps belong to the Capability Ledger and live Career state, not this strategy.
+UpgradePilot retains its meaningful dependency-investigation mission and inspectable Python/evidence/test architecture. Select bounded opportunities for personal source/test modification, failure diagnosis and explanation without making every assistant-built increment a learning task. Preserve useful product evidence and AI contribution boundaries.
 
-### Active AI-full-implementation portfolio/support assets
+### Other assets and allocation
 
-**JobHunter** has two approved roles:
-
-- Career market-intelligence infrastructure under `market/jobhunter/`;
-- active Applied-AI product/portfolio asset.
-
-Its current implementation does not automatically establish Ali's FastAPI, SQLite/SQL, LLM, testing, or backend ownership.
-
-**Sentinel** is an active AI-full-implementation ML/data/security research and portfolio asset. Its strongest current Career value is the evidence-driven R4 research story around dataset integrity, leakage grouping, evaluation adequacy, and refusal to authorize stronger training/quality claims while confirmed-negative evidence is absent.
-
-Its current implementation does not automatically establish Ali's current ML/data/source ownership.
-
-### Historical project
-
-AegisLab supplies security-learning, failure-diagnosis, and project-design evidence and remains inactive unless a later Career need justifies a bounded reuse.
-
-### Allocation rule
-
-Only UpgradePilot is the primary capability-building route.
-
-JobHunter and Sentinel may continue technically under AI-full-implementation without becoming parallel learning flagships. Ali should not attempt to learn all three codebases simultaneously.
-
-### Supporting work
-
-A supporting mini-project or exercise may be admitted only when:
-
-- a specific employment-critical gap cannot be addressed proportionately in the flagship or an already active portfolio project;
-- the scope is bounded;
-- the output has clear capability or portfolio value;
-- the allocation does not undermine the primary project;
-- completion or stop criteria are explicit.
-
-Current Career policy does **not** justify another supporting project merely to accumulate technologies. SQL/relational-data evidence should first be sought through a bounded responsibility in an existing project or a minimal exercise if no proportional project path exists.
+JobHunter remains Career market-intelligence infrastructure and an AI-directed applied-AI portfolio asset; Sentinel remains specialized AI-led ML/data/security research with separately bounded historical hands-on context. Neither establishes independent implementation ownership. EdgePilot remains personal research; projects-learning is learning infrastructure. No additional primary route is authorized. Do not prescribe weekly hours before the owner's allocation decision. Supporting work must address a named gap with scope and stop criteria under portfolio policy. Avoid forcing SQL or other technologies into a project without a legitimate responsibility.
 
 ## 10. Portfolio claim strategy
 
