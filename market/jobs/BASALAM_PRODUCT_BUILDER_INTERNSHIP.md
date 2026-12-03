@@ -2,10 +2,10 @@
 
 **Canonical serious-vacancy record**  
 **Admitted:** 2026-10-19  
-**Current public-safe status:** `APPLICATION_READY_PENDING_PRIVATE_FEASIBILITY`  
+**Current public-safe status:** `REVIEW_READY_PENDING_PRIVATE_FEASIBILITY_AND_APPROVAL`  
 **Source:** Basalam direct careers page, discovered through IranEstekhdam  
 **Role family:** Technical Product / Product Builder / Problem Solving  
-**Location/work mode:** Qom / onsite from current public listing evidence; private practicality unresolved
+**Location/work mode:** October listing indicated Qom / onsite; December employer page does not confirm work location/mode; private practicality unresolved
 
 ## Why this record exists
 
@@ -15,7 +15,7 @@ It is therefore worth preserving independently for application, later employer f
 
 ## Current decision
 
-**APPLICATION TRACK — conditional only on private onsite/Qom practicality.**
+**REVIEW READY — native employer listing/form reverified December 3; private feasibility and owner approval pending.**
 
 Public evidence supports:
 
@@ -86,3 +86,9 @@ Keep contact details, private location/relocation details, compensation, corresp
 - Preserve existing fit/claim analysis and any tailored package as reusable materials. Do **not** mark `SUBMITTED`, `REJECTED` or `STALE_OR_CLOSED` from retrieval failure.
 - Before action, re-open the actual source/application page, confirm it is accepting applications, recheck any changed requirements and private feasibility; record an actual submission only after evidence.
 - November market evidence: `../../tracking/research/2026-11-06_IRAN_JOB_MARKET_REVALIDATION.md`.
+
+## 2026-12-03 vacancy revalidation and application review
+
+- Employer [careers index](https://join.basalam.com/) lists the role and the [linked native JD/form](https://join.basalam.com/influence-as/%DA%A9%D8%A7%D8%B1%D8%A2%D9%85%D9%88%D8%B2-product-builder/) was retrieved. This supersedes November 6 retrieval uncertainty for listing visibility, not proof of a successful submission or a fresh posting date.
+- Refreshed claim audit and existing tailored CV/Persian application note. Role fit is credible at internship level; exact mentorship, location/mode and private feasibility remain unresolved.
+- **Not submitted; no employer contact.** Next: owner reviews the packet and confirms feasibility before any separately authorized submission.
