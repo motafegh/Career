@@ -1,11 +1,11 @@
 # UpgradePilot — Career Project Record
 
 **Owner:** Ali Rajabi  
-**Career role:** Primary flagship  
+**Career role:** Maintained engineering portfolio project with bounded personal ownership practice (owner decision, 2026-12-03)  
 **Status:** Active independently  
-**Last Career inspection:** 2026-09-11  
+**Last Career inspection:** 2026-12-03 (bounded review)  
 **Technical authority:** `https://github.com/motafegh/UpgradePilot`  
-**Active Career-side execution plan:** [`2026-09-11_DAY90_PERSONAL_OWNERSHIP_AND_LEARNING_EXECUTION_PLAN.md`](2026-09-11_DAY90_PERSONAL_OWNERSHIP_AND_LEARNING_EXECUTION_PLAN.md)
+**Historical Career-side Day-90 execution plan (not active):** [`2026-09-11_DAY90_PERSONAL_OWNERSHIP_AND_LEARNING_EXECUTION_PLAN.md`](2026-09-11_DAY90_PERSONAL_OWNERSHIP_AND_LEARNING_EXECUTION_PLAN.md)
 
 ## 1. Stable purpose
 
@@ -23,7 +23,7 @@ It is decision support, not an automatic merge bot, generic vulnerability scanne
 
 ## 2. Career role
 
-UpgradePilot is the main current vehicle for converting broad AI-assisted exposure into narrower, testable, reproducible, and increasingly owned technical capability.
+UpgradePilot is a maintained engineering portfolio project, with bounded personal ownership practice selected for meaningful source/test modification, failure diagnosis and explanation. AegisLab is the primary hands-on learning route. Do not require tracking every assistant-built increment or assign permanent weekly hours.
 
 It is intended to produce evidence in:
 
@@ -50,6 +50,8 @@ At this inspection point, the project had just implemented the first determinist
 This paragraph is only a dated coarse Career snapshot. Current technical continuation and exact test/gate state belong exclusively to UpgradePilot `MEMORY.md`, active source/tests, selected plans/specifications, and working records.
 
 ## 4. Current Career evidence
+
+The [December 3 bounded review](../../../tracking/2026-12-03_BOUNDED_PERSONAL_CAPABILITY_REVIEW.md) retains earlier narrow D2 evidence, with recency and transfer qualifications. November 21 retained next-check review explicitly deferred independent learner reasoning; recent assistant-built product increments are not personal implementation evidence. Select one current bounded ownership case, then reassess on its actual learner-owned modification/test/diagnosis rather than routine commit progress.
 
 ### Retained evidence-backed conclusions
 
@@ -143,7 +145,7 @@ UpgradePilot should primarily generate increasingly defensible evidence of:
 
 Career should not require total repository mastery.
 
-The active Career-side execution plan for these outcomes is [`2026-09-11_DAY90_PERSONAL_OWNERSHIP_AND_LEARNING_EXECUTION_PLAN.md`](2026-09-11_DAY90_PERSONAL_OWNERSHIP_AND_LEARNING_EXECUTION_PLAN.md).
+The historical Career-side Day-90 plan (no longer active) is [`2026-09-11_DAY90_PERSONAL_OWNERSHIP_AND_LEARNING_EXECUTION_PLAN.md`](2026-09-11_DAY90_PERSONAL_OWNERSHIP_AND_LEARNING_EXECUTION_PLAN.md).
 
 ## 9. Portfolio value to preserve
 
