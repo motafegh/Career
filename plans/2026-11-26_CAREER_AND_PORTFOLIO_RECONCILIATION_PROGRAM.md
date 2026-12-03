@@ -77,10 +77,10 @@ Source routes: [UpgradePilot memory](https://github.com/motafegh/UpgradePilot/bl
 - [x] R1 overdue cycle assessment and closeout decision (see linked closeout; actual private applications unverified).
 - [x] R2 bounded personal capability and learning evidence reassessment — [December 3 review](../tracking/2026-12-03_BOUNDED_PERSONAL_CAPABILITY_REVIEW.md); no level promotion, direct practical reassessments remain open.
 - [~] R3 project roles decided: AegisLab primary hands-on learning; UpgradePilot maintained portfolio + bounded ownership practice. Permanent weekly hours intentionally open; no allocation split adopted.
-- [~] R4 bounded recommendation recorded in [Career review log](../tracking/CAREER_REVIEW_LOG.md#2026-12-03--r4-bounded-direction-recommendation-pending-owner-decision); owner approval pending, no strategy change.
+- [~] R4 owner-stated long-term direction used for evidence-to-applications milestone; broad first-role lanes retained. No current seniority or canonical CV change; full strategy closeout remains open.
 - [ ] R5 cross-project learning / relearning macro plan.
-- [ ] R6 fresh market evidence and role calibration.
-- [ ] R7 CV and portfolio claims.
+- [~] R6 bounded cross-lane research and requirements mapping delivered; primary-source coverage incomplete (two employer-domain postings, one employer; five secondary descriptions). Broader representative calibration remains open.
+- [~] R7 private tailored drafts, interview stories and project claim reconciliation delivered for two roles. Canonical CV unchanged; no public draft publication or full positioning closeout.
 - [ ] R8 authority consistency.
 - [ ] R9 next bounded cycle and closure.
 
@@ -93,3 +93,7 @@ R2 completed as a bounded published-evidence review; actual learner-owned change
 ## 8. R4 recommendation checkpoint — December 3
 
 A bounded [R4 proposal](../tracking/CAREER_REVIEW_LOG.md#2026-12-03--r4-bounded-direction-recommendation-pending-owner-decision) distinguishes the owner's long-term AI Security Automation Engineer direction from present evidence and first-role lanes. One seven-day evidence-to-role transfer test is proposed, not started. Await owner decision; no permanent hours, application submission/contact, final strategy, capability promotion or successor cycle change. R5–R9 remain open.
+
+## 9. December 3 evidence-to-applications milestone
+
+Owner directed an end-to-end bounded milestone, using AI Security Automation Engineer as the long-term direction and maintaining first-role breadth. See the [public-safe review outcome](../tracking/CAREER_REVIEW_LOG.md#2026-12-03--bounded-evidence-to-applications-milestone). Two application drafts, interview evidence and optional standalone learner checkpoint were delivered privately; no drafts committed. Source coverage and employer-channel integrity/feasibility checks remain outstanding. Permanent hours, canonical CV, technical projects and submission authority unchanged. No AegisLab task assigned. R4/R6/R7 have concrete outputs but are not automatically full reconciliation-stage closure. Next action in CAREER_STATE.
