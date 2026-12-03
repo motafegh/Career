@@ -869,3 +869,38 @@ project repositories
 **Evidence:** [Bounded capability review](../tracking/2026-12-03_BOUNDED_PERSONAL_CAPABILITY_REVIEW.md) records project-preserved personal actions/explanations, assistant execution, corrections, recency and unresolved transfer. No new direct assessment or runtime rerun. [Basalam audit](../tracking/research/2026-10-19_BASALAM_PRODUCT_BUILDER_INTERNSHIP_CLAIM_AUDIT.md) records employer listing/form retrieval.
 
 **Decisions:** No D-level promotion. Historical AegisLab prerequisites unavailable until re-established. Adopt qualitative project roles; permanent weekly hours/split open; no new technical project or employment title. R2 bounded review complete, R3 role decision complete with quantitative allocation open. Refresh one existing [Basalam packet](../market/2026-10-19_BASALAM_PRODUCT_BUILDER_APPLICATION_PACKAGE.md); practical eligibility/work-mode/schedule/compensation and owner approval unverified, no employer contact/submission. No broad market or CV/positioning closeout. Keep direction and first-role decision at R4/R6; live continuation in CAREER_STATE.
+
+---
+
+### 2026-12-03 — R4 bounded direction recommendation (pending owner decision)
+
+**Status:** PROPOSED — owner decision pending. No strategy, CV, capability depth, application authorization, weekly hours or successor cycle change adopted.
+
+**Question:** How should the owner's stated long-term direction, AI Security Automation Engineer, guide personal development without narrowing first employment prematurely or implying current professional engineering seniority?
+
+**Evidence inspected:** [December 3 bounded personal capability review](2026-12-03_BOUNDED_PERSONAL_CAPABILITY_REVIEW.md), [live Career state](../CAREER_STATE.md), [controlling strategy](../strategy/CAREER_STRATEGY.md), [reconciliation program](../plans/2026-11-26_CAREER_AND_PORTFOLIO_RECONCILIATION_PROGRAM.md). This is an evidence-led positioning recommendation, not fresh market calibration or direct learner examination.
+
+**Recommendation:** Retain Python/software/data/applied-AI foundations; use AI Security Automation Engineer as the stated long-term specialization, not a current job title. Proposed working identity: developing applied-AI and security engineering capabilities. Retain the current public headline (Junior Software Engineer | Python, Data & Applied AI) pending R7. Suggested explanatory wording: "Engineering career-transition candidate focused on Python, applied AI and automation, with a developing specialization in defensive security and AI-assisted security operations." Prior operational/executive maturity is transferable, not professional software/security seniority. Do not equate AI-assisted engineering practice with independent implementation ownership.
+
+**First-role lanes (fit hypotheses, not current vacancy or market-demand claims):**
+
+- Applied AI: junior/mentored AI implementation, grounded output evaluation and bounded AI application integration; not independent production ML/LLM platform ownership.
+- Automation and integration: scoped API/data/workflow/internal-tool implementation, troubleshooting and verification; strong transferable process and stakeholder experience; no unsupported production automation/tool mastery.
+- Technical product/application support: real system investigation, requirements, APIs/logs, defect reproduction and engineering feedback; avoid generic nontechnical work or an experienced software-PM claim.
+- Selective defensive security: trainee/junior supervised SOC, log/detection investigation and security automation where entry requirements and mentorship fit; not independent incident response, SOC operations, penetration testing or security engineering ownership.
+
+Keep role scope, mentorship, access and actual day-one responsibility above titles. No new role ranking from a single vacancy; broader market validation remains R6.
+
+**Strongest evidence:** Recent personally run guided Linux socket/process/journal inspection; guided changed-case detection reasoning and some delayed recall; reported guided hashing practice with corrected identity/trust reasoning; personally judged unsupported AI conclusions and weak next observations; retained narrow UpgradePilot D2 source/test and proof-limit reasoning, recurring technical critique and JobHunter product direction. Historical ML training/data experience and professional business/process responsibility strengthen context. Assistant-built code, inference runs, native Sigma experiments and test counts are not personal implementation. No D-level increase.
+
+**Two decision-changing gaps:**
+1. Independent transferable implementation and causal diagnosis: no sufficient recent personally owned source/test modification, changed-case execution, unfamiliar failure diagnosis or low-assistance transfer. Limits standalone engineering roles across all lanes, including AI/automation.
+2. Current defensive operational depth and retained foundations: historical pre-November-22 AegisLab learning reset; fresh real telemetry, independently operating/diagnosing security workflows, SSH/crypto foundations and practical security-tool use unestablished. Limits defensive security to supervised, appropriately scoped entry opportunities rather than security-only targeting.
+
+Separate uncertainty: no representative current market sample or confirmed employer feedback; these are unresolved external validation, not a third personal skill gap.
+
+**One proposed next-cycle test (7 calendar days from separate owner approval; not started):** AegisLab evidence-to-role transfer check. Select one safe, existing, learner-appropriate defensive investigation responsibility within project-local authority. Ali personally operates it, makes one meaningful bounded Python/fixture or configuration change, predicts and verifies behavior, diagnoses one controlled changed/failing case with reduced help, explains the evidence/AI limitations, then reconstructs the key reasoning after at least 48 hours. The assistant may teach and review, not execute the assessed actions or supply the diagnosis; record help, observable output and transfer limits. Use synthetic or otherwise already authorized lab inputs; do not require new infrastructure, privilege changes or bypass existing foundations gates. If prerequisite/device access blocks action, record the blocker, not success. Compare that same evidence against four representative current native JDs (one per first-role lane if retrievable) on must-have duties, mentorship and access; no applications/contact. This is one small capability-to-role calibration test, not R6 market prevalence evidence.
+
+**Decision at stop:** If personal operation/change/diagnosis and recall are supported, retain the specialization recommendation with stronger bounded evidence; consider defensive roles only if the actual JD gate fits. If partial or blocked, retain the ambition but keep first-role targeting broad and make the specific missing responsibility the next learning objective. No automatic depth or strategy promotion. Stop after the test or its seven-day limit, with no repeat by default.
+
+**Owner decision needed now:** approve, adjust or reject the proposed identity/first-role distinction and one short test. AegisLab remains primary hands-on learning; UpgradePilot remains maintained portfolio with bounded ownership practice. Permanent hours remain open; Basalam remains review-ready, not submitted. No employer contact or other project modifications. Do not initiate the test or R5/R6/R7 without the next owner decision.
