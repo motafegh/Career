@@ -2,7 +2,7 @@
 
 **Owner:** Ali Rajabi  
 **Status:** Approved and controlling cross-project capability record  
-**Last reviewed:** 2026-09-08 — early Day-60 A7 capability reassessment  
+**Last reviewed:** 2026-12-03 — bounded R2 evidence/recency review; no depth promotion
 **Responsibility:** Capability depth, evidence, assistance, recency, confidence, transfer limits, claim boundaries, and reassessment across all projects and work
 
 ## 1. Boundary
@@ -339,6 +339,10 @@ Confidence: High that this stronger ownership proposition remains unestablished
 Transfer limit: Do not infer from commits under Ali's GitHub identity, green/AI-generated tests, source reading, or design approval
 Next reassessment: One legitimate current modification and one real failure/diagnosis with reduced assistance, whether in the same responsibility or separate bounded cases
 ```
+
+### 8.15 December 3 bounded evidence and recency qualification
+
+See [R2 review](2026-12-03_BOUNDED_PERSONAL_CAPABILITY_REVIEW.md) for action-by-action attribution, dates and sources. No existing level is promoted. The September records above remain dated assessments, not proof of present recall. In particular 8.4's historical July lab is **unavailable as a current prerequisite** under the AegisLab owner reset; newer guided socket/process/journal inspection supports only that narrow practical scope. Guided detector predictions, reported hashing CLI practice and explanation, and AI-output evaluation strengthen bounded evidence but do not establish independent implementation, cryptography, SOC, or agent integration. UpgradePilot recent development does not establish independent learner reasoning; retain prior narrow D2 at demonstrated scope, not broad current mastery. 8.14 remains unestablished. SQL, deployment, professional code-review collaboration and broad debugging remain open. Next evidence: learner-owned changed case/diagnosis and delayed recall in AegisLab, and one bounded source/test ownership case in UpgradePilot. No new direct assessment or runtime rerun in Career.
 
 ## 9. Capability-family baseline
 
