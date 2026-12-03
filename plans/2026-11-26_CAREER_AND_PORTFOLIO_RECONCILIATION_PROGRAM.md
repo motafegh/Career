@@ -77,7 +77,7 @@ Source routes: [UpgradePilot memory](https://github.com/motafegh/UpgradePilot/bl
 - [x] R1 overdue cycle assessment and closeout decision (see linked closeout; actual private applications unverified).
 - [x] R2 bounded personal capability and learning evidence reassessment — [December 3 review](../tracking/2026-12-03_BOUNDED_PERSONAL_CAPABILITY_REVIEW.md); no level promotion, direct practical reassessments remain open.
 - [~] R3 project roles decided: AegisLab primary hands-on learning; UpgradePilot maintained portfolio + bounded ownership practice. Permanent weekly hours intentionally open; no allocation split adopted.
-- [ ] R4 direction / identity review.
+- [~] R4 bounded recommendation recorded in [Career review log](../tracking/CAREER_REVIEW_LOG.md#2026-12-03--r4-bounded-direction-recommendation-pending-owner-decision); owner approval pending, no strategy change.
 - [ ] R5 cross-project learning / relearning macro plan.
 - [ ] R6 fresh market evidence and role calibration.
 - [ ] R7 CV and portfolio claims.
@@ -89,3 +89,7 @@ R0/R1 are bounded to published evidence; reopen only if material missing evidenc
 ## 7. December 3 review decision
 
 R2 completed as a bounded published-evidence review; actual learner-owned changed-case execution, diagnosis and delayed recall are next evidence gates, not prerequisites for recording this review. Owner explicitly selected qualitative R3 roles. Do not reopen flagship selection without material new evidence or owner request. Permanent weekly hours remain open. R4 direction and R5 learning macro strategy next; R6 broad market calibration still open. One parallel application was prepared for review: [Basalam Product Builder](../market/2026-10-19_BASALAM_PRODUCT_BUILDER_APPLICATION_PACKAGE.md), employer listing/form reverified, private feasibility and owner approval outstanding; no submission/contact. This is not completion of broad market analysis or R7 positioning. Close or explicitly re-scope remaining stages at the next material decision; no arbitrary deadline or weekly split adopted.
+
+## 8. R4 recommendation checkpoint — December 3
+
+A bounded [R4 proposal](../tracking/CAREER_REVIEW_LOG.md#2026-12-03--r4-bounded-direction-recommendation-pending-owner-decision) distinguishes the owner's long-term AI Security Automation Engineer direction from present evidence and first-role lanes. One seven-day evidence-to-role transfer test is proposed, not started. Await owner decision; no permanent hours, application submission/contact, final strategy, capability promotion or successor cycle change. R5–R9 remain open.
