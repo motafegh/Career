@@ -930,3 +930,15 @@ Separate uncertainty: no representative current market sample or confirmed emplo
 **Disposition:** Sahab strongest verified employer-controlled route; Punez strongest apparent immediate entry fit; both private tailored CVs, Persian notes and interview preparation prepared, not submitted. One private shortlist package plus two separate CV drafts created and reopened successfully as UTF-8. No drafts or private fields committed. Guided personal action, historical experience and assistant-built work kept distinct per December 3 R2; no capability promotion. No broad market or eligibility conclusion. Existing canonical CV and permanent allocation unchanged. No project assignment.
 
 **Next:** Owner review and private feasibility, current route recheck, and separate authorization before any submission. Do not upload to questionable pages. No employer contact occurred.
+
+---
+
+### 2026-12-03 — Candidate-owned application and interview readiness
+
+**Scope:** Owner requested completion building on the private package at baseline `b7b50c84`, not another vacancy search. Existing source pages only; no employer contact, application, account interaction, AegisLab assignment, canonical CV or permanent allocation change.
+
+**Evidence:** Direct retrieval initially inaccessible; fallback fresh-read returned HTTP 200 on the [Sahab form](https://careers.sahab.ir/candidate/forms/application/62c00b98fe848500254c97c1), [IranEstekhdam vacancy](https://iranestekhdam.ir/?p=3132687) and [Punez native listing](https://quera.org/magnet/jobs/wxwjk). No material change observed in retrieved role, entry gates or public application controls. Separate board deadline remains 2027-01-04, not employer-form confirmed. Punez full-time header versus full-/part-time description remains explicitly unresolved. No Punez deadline displayed; authenticated submission/actual acceptance untested.
+
+**Deliverables:** Private revised role-specific CVs and notes, private fact checklist and defensible interview follow-ups, two standalone candidate-owned mock work samples with synthetic inputs and separate grading/walkthrough guide. Archive with 15 expected files reopened and byte-checked; guide reopened; assistant reference CLI/fixture and tally checks passed. Candidate has not attempted either; no mastery, performance, employer-test or capability-level claim. No new market-wide calibration, private draft publication or project work.
+
+**Decision:** Preparation milestone complete; candidate decides whether to attempt either optional exercise, records actual assistance/results, privately verifies contact/education/employment and work-arrangement feasibility, and separately authorizes any future application. Basalam reserve unchanged. No submission or contact occurred.
