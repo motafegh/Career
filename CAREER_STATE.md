@@ -2,7 +2,7 @@
 
 **Owner:** Ali Rajabi  
 **Status:** Sole owner of live Career position  
-**Last updated:** 2026-12-03 — bounded R2 review completed; owner-selected project roles adopted; one application prepared for review
+**Last updated:** 2026-12-03 — R4 bounded recommendation recorded; owner decision pending; no strategy change
 **Update rule:** Change only after a material career event, formal review, or explicit durable Career decision
 
 ## 1. Current position
@@ -22,7 +22,7 @@
 | New-discovery sources | **Jobinja + e-estekhdam + IranEstekhdam + JobVision** as current primary public discovery sources; direct Jabama careers retained as supplementary direct-employer watch |
 | Application state | **Basalam Product Builder** employer careers listing/form reverified 2026-12-03; [review-ready package](market/2026-10-19_BASALAM_PRODUCT_BUILDER_APPLICATION_PACKAGE.md), practical feasibility and owner approval pending; not submitted. Other October/November leads require fresh verification. No confirmed employer feedback; private outcomes unknown. |
 | Workload | Existing safe ceiling retained; **permanent weekly hours and split open**. No second primary route; no reinstatement of expired percentages. |
-| Next scheduled checkpoint | December 3 interim review completed; next material owner decision: Basalam feasibility/review and R4 direction; allocation remains open. |
+| Next scheduled checkpoint | Owner decision on bounded R4 recommendation and proposed seven-day test; Basalam feasibility/review remains open. |
 
 ## 2. Cycle closeouts
 
@@ -270,7 +270,7 @@ No application is considered submitted until actually submitted and privately ev
 
 ## 9. Exact next Career action
 
-> **Review the single Basalam Product Builder package with the owner and resolve practical feasibility and interest before any separately authorized submission. R2 bounded evidence review is complete; R3 qualitative roles are adopted, permanent weekly hours intentionally open. Next Career decision is R4 long-term direction vs first-employment positioning, informed by R6 fresh market evidence; R5 defines compact learner-owned evidence and recall goals without taking over project learning. AegisLab remains primary hands-on learning; UpgradePilot maintained portfolio with bounded ownership practice. No level promotion or new execution cycle adopted.**
+> **Await owner decision on the [bounded R4 recommendation](tracking/CAREER_REVIEW_LOG.md#2026-12-03--r4-bounded-direction-recommendation-pending-owner-decision): stated long-term AI Security Automation Engineer specialization, broad evidence-bounded first-role lanes and one proposed seven-day capability-to-role test. No strategy adoption or test execution yet. Keep AegisLab as primary hands-on learning and UpgradePilot maintained with bounded ownership practice. Permanent hours remain open. Basalam remains review-ready pending private feasibility and separate authorization; no submission or employer contact.**
 
 ## 10. Next review triggers
 
