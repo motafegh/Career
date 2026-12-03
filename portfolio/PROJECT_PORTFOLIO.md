@@ -2,7 +2,7 @@
 
 **Owner:** Ali Rajabi  
 **Status:** Approved and controlling Career project-portfolio record  
-**Last reviewed:** 2026-11-26 — factual portfolio reconciliation; permanent learning roles pending R3
+**Last reviewed:** 2026-12-03 — owner selected hands-on learning and maintained portfolio roles; weekly allocation open
 **Responsibility:** Current project list, Career roles, allocation class, durable contribution, claim boundaries, and review triggers
 
 ## 1. Portfolio purpose
@@ -23,22 +23,22 @@ This file owns **current project roles**, not fast-changing capability scores, e
 
 ## 2. Portfolio status during reconciliation
 
-The [November reconciliation program](../plans/2026-11-26_CAREER_AND_PORTFOLIO_RECONCILIATION_PROGRAM.md) governs the review of personal learning allocation. The table preserves the last approved Career roles where unchanged; AegisLab is active, not historical-only. R3 will determine the permanent primary route and workload. The expired cycle percentages do not carry forward automatically.
+The [November reconciliation program](../plans/2026-11-26_CAREER_AND_PORTFOLIO_RECONCILIATION_PROGRAM.md) records the review. On December 3 the owner selected AegisLab as primary hands-on learning and UpgradePilot as maintained portfolio with bounded personal ownership practice. Permanent weekly hours remain open; expired cycle percentages do not carry forward.
 
 | Project | Career role | Execution state | Main Career contribution | Technical authority |
 |---|---|---|---|---|
-| UpgradePilot | Last approved primary capability/ownership flagship; role under R3 review | Active independently | Current Python/evidence/testing capability vehicle and main ownership-growth project | `motafegh/UpgradePilot` |
+| UpgradePilot | Maintained engineering portfolio asset + bounded personal ownership practice | Active independently | Tested Python/evidence system and targeted source/test/diagnosis evidence | `motafegh/UpgradePilot` |
 | JobHunter | AI-full-implementation applied-AI product + Career market-intelligence infrastructure + portfolio asset | Active independently | Applied-AI reliability/product narrative and current market observation; not automatic Ali implementation evidence | `motafegh/jobhunter` |
 | Sentinel | AI-full-implementation ML/data/security research asset + portfolio case-study source | Active independently | Historical Ali-involved ML/data evidence, now contextualized by an earlier academic ML/image-analysis thread, plus current AI-led research/evaluation narrative; not automatic current Ali implementation evidence | `motafegh/sentinel-` |
-| AegisLab | Reactivated primary-learning candidate; formal role pending R3 | Active under Core v2 | Defensive operations, evidence-centered security automation and bounded local AI learning; personal ownership still under assessment | `motafegh/AegisLab` |
+| AegisLab | Primary hands-on learning project | Active under Core v2 | Defensive operations, evidence-centered security automation and bounded local AI learning; personal ownership still under assessment | `motafegh/AegisLab` |
 
-No additional project is admitted by this reconciliation. EdgePilot is separate personal research without protected Career allocation; projects-learning is existing learning infrastructure rather than a flagship. JobHunter and Sentinel may continue technically without becoming parallel personal learning flagships. Preserve the single-primary default; R3 decides the new allocation.
+No additional project is admitted by this reconciliation. EdgePilot is separate personal research without protected Career allocation; projects-learning is existing learning infrastructure rather than a flagship. JobHunter and Sentinel may continue technically without becoming parallel personal learning flagships. AegisLab is the single primary personal learning route. Quantitative time allocation remains open.
 
 ## 3. Portfolio narrative
 
 The intended professional story is:
 
-> Ali is transitioning from substantial prior operational/executive responsibility and an engineering background that already included an academic ML/image-analysis thesis into Python/data/AI engineering through mission-driven projects using real evidence and AI assistance. UpgradePilot is the current effort to convert broad technical context into narrower, tested, reproducible, and increasingly owned engineering capability. JobHunter adds an AI-directed applied-AI product and semantic-reliability story. Sentinel extends a longer ML/data thread: the earlier academic 3D rock-core/neural-network work provides historical context, while later Sentinel work adds hands-on model/data-quality experience and a current AI-led research case in which bad data, leakage, or inadequate evaluation evidence can stop stronger training or quality claims. Repository sophistication, academic exposure, and historical project context are not treated as current Ali capability automatically.
+> Ali is transitioning from substantial prior operational/executive responsibility and an engineering background that already included an academic ML/image-analysis thesis into Python/data/AI engineering through mission-driven projects using real evidence and AI assistance. AegisLab is the hands-on learning route for operating, understanding and evaluating security/AI systems; UpgradePilot retains a substantial engineering portfolio artifact and bounded opportunities for personal ownership practice. JobHunter adds an AI-directed applied-AI product and semantic-reliability story. Sentinel extends a longer ML/data thread: the earlier academic 3D rock-core/neural-network work provides historical context, while later Sentinel work adds hands-on model/data-quality experience and a current AI-led research case in which bad data, leakage, or inadequate evaluation evidence can stop stronger training or quality claims. Repository sophistication, academic exposure, and historical project context are not treated as current Ali capability automatically.
 
 This story must remain evidence-backed. It does not claim that all code or architecture was independently produced by Ali.
 
@@ -46,17 +46,17 @@ This story must remain evidence-backed. It does not claim that all code or archi
 
 | Capability or outcome | UpgradePilot | JobHunter | Sentinel | AegisLab |
 |---|---|---|---|---|
-| Python application engineering | Primary current capability vehicle | Repository/product evidence; Ali ownership separately assessed | Historical exposure; current AI implementation | Limited/supporting |
-| Testing and debugging | Primary current ownership-growth area | Strong repository behavior; Ali ownership separately assessed | Historical exposure; current research validation AI-led | Guided diagnostic evidence |
-| API/external-data acquisition | Primary current evidence vehicle | Job-source/product infrastructure | Historical real-data acquisition | Limited |
+| Python application engineering | Bounded ownership practice | Repository/product evidence; Ali ownership separately assessed | Historical exposure; current AI implementation | Limited/supporting |
+| Testing and debugging | Bounded source/test/diagnosis practice | Strong repository behavior; Ali ownership separately assessed | Historical exposure; current research validation AI-led | Guided diagnostic evidence |
+| API/external-data acquisition | Bounded evidence practice | Job-source/product infrastructure | Historical real-data acquisition | Limited |
 | Data validation and provenance | Primary current evidence vehicle | Strong source-truth/provenance product story | Dataset/evidence-lineage research story | Evidence-discipline concepts |
 | SQL and persistence | Role-dependent Career gap; project use only if legitimate | Repository uses SQLite but does not prove Ali SQL capability | Mixed/uncertain historical exposure | Not primary |
 | ML and evaluation | Bounded/later project value | LLM semantic-evaluation product story | Strongest ML/data/evaluation portfolio source | Not primary |
 | Grounded AI/LLM systems | Bounded product responsibility | Primary applied-AI product story | Secondary/current AI-led research support | Not primary |
-| Secure engineering | Product trust/evidence boundaries | Provenance/semantic fail-closed boundaries | Security-research context | Primary historical interest and guided evidence |
-| Linux and operational reasoning | Supporting environment work | Local-first operation | Historical exposure | Strong guided lab exposure |
+| Secure engineering | Product trust/evidence boundaries | Provenance/semantic fail-closed boundaries | Security-research context | Primary hands-on defensive learning route |
+| Linux and operational reasoning | Supporting environment work | Local-first operation | Historical exposure | Guided inspection; foundations rebuild |
 | Advanced systems | Evidence-led future pilots only | Do not add for fashion | Broad exposure without automatic current Ali ownership | Design-level exposure |
-| Portfolio explanation | Primary ownership-defense target | Selected asset | Selected case-study source | Candidate under review |
+| Portfolio explanation | Primary ownership-defense target | Selected asset | Selected case-study source | Primary hands-on learning; claims gated |
 
 This table describes portfolio contribution, not current D-level capability. The canonical current capability conclusion is `tracking/CAPABILITY_EVIDENCE_LEDGER.md`.
 
@@ -87,7 +87,7 @@ Do not encode fast-changing capability checkpoints or exact E2/application statu
 
 ## 7. Portfolio rules
 
-- Maintain one primary personal learning route by default; UpgradePilot was the last formally approved primary, and AegisLab is now a candidate under review.
+- AegisLab is the single primary personal learning route; UpgradePilot is maintained with bounded ownership practice. No permanent weekly split adopted.
 - An active AI-full-implementation project may be a portfolio asset without becoming a capability-building route.
 - Historical projects must not receive Career learning tasks without a named Career purpose.
 - A repository is not automatically a portfolio item or a capability claim.
@@ -98,10 +98,10 @@ Do not encode fast-changing capability checkpoints or exact E2/application statu
 - A project should be shown through its problem, behavior, evidence, decisions, failures, and ownership—not only its README or diagram.
 - Do not attempt to learn all active repositories in parallel.
 
-## 8. Prior portfolio priorities — retained pending R3
+## 8. Current portfolio priorities
 
-1. Keep UpgradePilot as the primary current capability/ownership source.
-2. Convert legitimate UpgradePilot work into stronger proof, source/test understanding, meaningful modification, diagnosis, transfer, and explanation where opportunities naturally occur.
+1. Keep AegisLab as the primary hands-on learning route; use its learner-owned operation, changed cases, diagnosis and recall as evidence gates.
+2. Maintain UpgradePilot as a portfolio project; select bounded ownership cases rather than following every AI-generated increment. Preserve proof limits, source/test reasoning, modification, diagnosis and explanation.
 3. Keep public project explanations concise and evidence-bounded.
 4. Use JobHunter as market infrastructure and a selected Applied-AI portfolio asset with explicit AI-full-implementation disclosure.
 5. Use Sentinel primarily as historical ML/data evidence plus the current AI-led evaluation/data-integrity case study.
@@ -118,7 +118,7 @@ Default starting points for later tailoring:
 - **Applied AI / AI Implementation:** JobHunter + UpgradePilot + Sentinel or another verified role-specific AI artifact.
 - **Junior data / data engineering:** UpgradePilot + JobHunter; Sentinel as supporting data/evaluation evidence where useful.
 - **ML trainee/junior ML:** Sentinel + UpgradePilot + JobHunter.
-- **AI/security:** AegisLab is now a candidate alongside Sentinel and UpgradePilot; choose only verified role-relevant evidence. JobHunter optional.
+- **AI/security:** AegisLab is a relevant developing hands-on asset alongside Sentinel and UpgradePilot; choose only verified role-relevant evidence. JobHunter optional.
 
 The actual vacancy controls final project selection and ordering.
 
