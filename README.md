@@ -39,10 +39,10 @@ This is a direction of travel, not a claim of professional depth in every listed
 
 ## Current project portfolio
 
-- **[UpgradePilot](https://github.com/motafegh/UpgradePilot)** — last approved primary capability/ownership flagship; personal allocation under review.
+- **[UpgradePilot](https://github.com/motafegh/UpgradePilot)** — maintained engineering portfolio project with bounded personal ownership practice.
 - **[JobHunter](https://github.com/motafegh/jobhunter)** — AI-full-implementation applied-AI product, Career market-intelligence infrastructure, and portfolio asset; repository capability is not automatic Ali implementation evidence.
 - **[Sentinel](https://github.com/motafegh/sentinel-)** — original Ali-involved AI-assisted ML/data/security work plus a later AI-led R4 research continuation; the two eras remain explicitly distinct.
-- **[AegisLab](https://github.com/motafegh/AegisLab)** — reactivated defensive-security and applied-AI learning project; formal primary/support role under review.
+- **[AegisLab](https://github.com/motafegh/AegisLab)** — primary hands-on defensive-security and applied-AI learning project.
 
 The prior employer-facing portfolio path was **UpgradePilot → JobHunter → Sentinel**; ordering will be reassessed during the current reconciliation. This Career repository should not be treated as the primary recruiter destination.
 
