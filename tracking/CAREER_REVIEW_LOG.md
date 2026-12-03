@@ -942,3 +942,15 @@ Separate uncertainty: no representative current market sample or confirmed emplo
 **Deliverables:** Private revised role-specific CVs and notes, private fact checklist and defensible interview follow-ups, two standalone candidate-owned mock work samples with synthetic inputs and separate grading/walkthrough guide. Archive with 15 expected files reopened and byte-checked; guide reopened; assistant reference CLI/fixture and tally checks passed. Candidate has not attempted either; no mastery, performance, employer-test or capability-level claim. No new market-wide calibration, private draft publication or project work.
 
 **Decision:** Preparation milestone complete; candidate decides whether to attempt either optional exercise, records actual assistance/results, privately verifies contact/education/employment and work-arrangement feasibility, and separately authorizes any future application. Basalam reserve unchanged. No submission or contact occurred.
+
+---
+
+### 2026-12-03 — Portfolio reviewer entry-point audit
+
+**Trigger and scope:** Owner requested a distinct portfolio entry-point review while privately reviewing the completed Sahabino/Punez package at `8d236854`. Read-only project audit, not a new vacancy search, application revision, technical task or strategy change.
+
+**Evidence:** Public repository homepages and 18 pinned text artifacts retrieved successfully through fresh public reads, with exact repository-content checks. Observed main snapshots: UpgradePilot `06feb5294f61146ba05eb88d4999ec47a1809bdf`, AegisLab `af2ed377178f7fc81d9f91e9b3438a5f6188694d`, JobHunter `5670350c525d78d0b1363469ce14ee4719c5cc8e`, Sentinel `df58da0e24e20d4dd87742baea2813b36757da52`. Earlier public reader access/caching barriers resolved with fresh reads and pinned raw links. No binary archive or runtime replay tested.
+
+**Result:** Private review-ready landing outline and two proposed role-specific evidence paths delivered. Existing entry points contain inspectable, bounded evidence; the main presentation improvement is result-first navigation and visible contribution attribution rather than repository rewrites. Assistant-authored reading walkthroughs are not independent reviewer evaluation or measured completion times. Historical, guided and assistant-built contributions remain distinct; no personal capability promotion or production/readiness claim.
+
+**Decision:** No public-facing change adopted. Private drafts and recommendation not committed; no changes to project repositories, profile, canonical CV, permanent hours, application materials or submission authority. The owner may review/approve a small future entry-point change separately. Existing application review remains the live Career action; actual independent reviewer evidence and candidate-owned technical evidence remain open.
