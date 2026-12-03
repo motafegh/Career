@@ -1,7 +1,7 @@
 # Career and Portfolio Reconciliation Program — November 2026
 
 **Initiated:** 2026-11-26  
-**Status:** Authorized by owner to proceed with necessary Career reconciliation; permanent strategy/role/allocation decisions remain evidence-gated.  
+**Status:** R0–R2 complete at bounded retained-evidence scope; R3 qualitative roles owner-approved, quantitative allocation open. R4–R9 remain evidence-gated. December 3 review explicitly re-scoped to bounded decisions rather than indefinite broad audit.  
 **Scope:** Career-level decisions and canonical truth owners, not technical project execution.  
 **Live authority:** [CAREER_STATE](../CAREER_STATE.md). This program is temporary and will close into the next approved cycle.
 
@@ -75,8 +75,8 @@ Source routes: [UpgradePilot memory](https://github.com/motafegh/UpgradePilot/bl
 
 - [x] R0 published repository comparison and discrepancy inventory (local-only verification not performed).
 - [x] R1 overdue cycle assessment and closeout decision (see linked closeout; actual private applications unverified).
-- [ ] R2 personal capability and learning evidence reassessment.
-- [ ] R3 portfolio role / allocation decision.
+- [x] R2 bounded personal capability and learning evidence reassessment — [December 3 review](../tracking/2026-12-03_BOUNDED_PERSONAL_CAPABILITY_REVIEW.md); no level promotion, direct practical reassessments remain open.
+- [~] R3 project roles decided: AegisLab primary hands-on learning; UpgradePilot maintained portfolio + bounded ownership practice. Permanent weekly hours intentionally open; no allocation split adopted.
 - [ ] R4 direction / identity review.
 - [ ] R5 cross-project learning / relearning macro plan.
 - [ ] R6 fresh market evidence and role calibration.
@@ -85,3 +85,7 @@ Source routes: [UpgradePilot memory](https://github.com/motafegh/UpgradePilot/bl
 - [ ] R9 next bounded cycle and closure.
 
 R0/R1 are bounded to published evidence; reopen only if material missing evidence is supplied. The next Career action is owned by CAREER_STATE, not this checklist. Market access failures and insufficient personal evidence are valid unresolved outcomes, not reasons to fabricate results or repeatedly rerun broad audits.
+
+## 7. December 3 review decision
+
+R2 completed as a bounded published-evidence review; actual learner-owned changed-case execution, diagnosis and delayed recall are next evidence gates, not prerequisites for recording this review. Owner explicitly selected qualitative R3 roles. Do not reopen flagship selection without material new evidence or owner request. Permanent weekly hours remain open. R4 direction and R5 learning macro strategy next; R6 broad market calibration still open. One parallel application was prepared for review: [Basalam Product Builder](../market/2026-10-19_BASALAM_PRODUCT_BUILDER_APPLICATION_PACKAGE.md), employer listing/form reverified, private feasibility and owner approval outstanding; no submission/contact. This is not completion of broad market analysis or R7 positioning. Close or explicitly re-scope remaining stages at the next material decision; no arbitrary deadline or weekly split adopted.
