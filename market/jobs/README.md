@@ -70,19 +70,19 @@ STALE_OR_CLOSED
 
 Do not mark `SUBMITTED` until actual submission is privately evidenced.
 
-## November 2026 freshness rule
+## December 3 application-readiness freshness rule
 
-The latest market revalidation is `../../tracking/research/2026-11-06_IRAN_JOB_MARKET_REVALIDATION.md`. The original October records below remain **materials/evidence records**, not confirmed-open November vacancies. Basalam alone was reverified at employer-page/form level on December 3; see its dated record. A failed or blocked attempt to retrieve a job does **not** establish it is closed. Check a current native employer/application surface before an APPLY or SUBMITTED transition.
-
-A title-only lead such as Sahab Junior Python Developer must remain in dated market research until its employer-authored JD and fit/access gates are resolved. Do not create a serious-job file merely because its listing is recent.
+See [public-safe readiness review](../../tracking/CAREER_REVIEW_LOG.md#2026-12-03--verified-application-readiness-milestone). Sahab exact employer-hosted form and separate board deadline verified; Punez native Quera role and matching company site retrieved. Private feasibility and approval remain open. Quera final authenticated submission not tested. No deadline inferred from listing age. Basalam both drafts reserve until independent trusted employer-linked route and location requirements established. Older October records remain historical materials, not current/open evidence. Failed retrieval is not closure. Private drafts stay outside Git.
 
 ## Current admitted records
 
-- `RAHYAB_AI_SPECIALIST.md` — APPLICATION_READY
-- `HELMAN_AI_SOFTWARE_AUTOMATION.md` — APPLICATION_READY
-- `TEJARAT_HOOSHMAND_AI_SOFTWARE_INTERNSHIP.md` — APPLICATION_READY
-- `BASALAM_PRODUCT_BUILDER_INTERNSHIP.md` — review ready; employer listing/form reverified 2026-12-03; practical feasibility/approval pending; not submitted
-- `JOOYESHGAR_PARDIS_ERAM_AI_ENGINEER.md` — SERIOUS_HOLD / HIGH-STRETCH
+- [SAHAB_SAHABINO_JUNIOR_PYTHON_DEVELOPER.md](SAHAB_SAHABINO_JUNIOR_PYTHON_DEVELOPER.md) — APPLICATION_TRACK, employer form verified, board deadline 2027-01-04.
+- [PUNEZ_AI_JUNIOR_BACKEND_DEVELOPER.md](PUNEZ_AI_JUNIOR_BACKEND_DEVELOPER.md) — APPLICATION_TRACK, native Quera role; practical feasibility/approval pending.
+- [BASALAM_PRODUCT_BUILDER_INTERNSHIP.md](BASALAM_PRODUCT_BUILDER_INTERNSHIP.md) — SERIOUS_HOLD, reserve.
+- `RAHYAB_AI_SPECIALIST.md`, `HELMAN_AI_SOFTWARE_AUTOMATION.md`, `TEJARAT_HOOSHMAND_AI_SOFTWARE_INTERNSHIP.md` — historical prepared materials, current opening unverified.
+- `JOOYESHGAR_PARDIS_ERAM_AI_ENGINEER.md` — SERIOUS_HOLD / HIGH-STRETCH, current opening unverified.
+
+Synapse and Dropp are conditional alternatives; retained in bounded readiness review, not additional automatic applications.
 
 ## Normal workflow
 
