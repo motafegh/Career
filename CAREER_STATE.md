@@ -2,7 +2,7 @@
 
 **Owner:** Ali Rajabi  
 **Status:** Sole owner of live Career position  
-**Last updated:** 2026-12-03 — verified application-readiness milestone; Sahab/Punez review drafts, alternatives and Basalam reserve
+**Last updated:** 2026-12-03 — candidate-owned Sahabino/Punez preparation milestone delivered privately; personal attempts and feasibility open
 **Update rule:** Change only after a material career event, formal review, or explicit durable Career decision
 
 ## 1. Current position
@@ -20,9 +20,9 @@
 | E2 / positioning state | Repository-side correction materially complete; remaining GitHub UI/account work **incomplete and deferred**, to be addressed when materially useful |
 | Active market lane | **Iran only for current operating focus**; international routes remain deferred, not rejected |
 | New-discovery sources | **Jobinja + e-estekhdam + IranEstekhdam + JobVision** as current primary public discovery sources; direct Jabama careers retained as supplementary direct-employer watch |
-| Application state | Sahab Junior Python employer form verified; separate platform deadline 2027-01-04. Punez AI junior native Quera vacancy and matching business site verified; private drafts for both prepared. Synapse/Dropp conditional alternatives; authenticated Quera submission untested. Basalam both drafts reserve. Feasibility/owner authorization pending; no submission/contact. |
+| Application state | Sahabino employer form and separate board deadline 2027-01-04 rechecked; Punez native Quera listing rechecked, full-time header vs full-/part-time description unresolved. Two tightened private drafts, interview preparation and optional standalone work samples delivered; no candidate attempts or submission/contact. Synapse/Dropp conditional alternatives; Basalam reserve. |
 | Workload | Existing safe ceiling retained; **permanent weekly hours and split open**. No second primary route; no reinstatement of expired percentages. |
-| Next scheduled checkpoint | Owner review of Sahab/Punez private drafts, practical eligibility and current-route check; optional standalone checkpoint. |
+| Next scheduled checkpoint | Owner review of tightened drafts and private facts/feasibility; choose optional candidate-owned sample(s), record actual assistance/results; separate submission authorization required. |
 
 ## 2. Cycle closeouts
 
@@ -238,7 +238,7 @@ No application is considered submitted until actually submitted and privately ev
 
 ## 9. Exact next Career action
 
-> **Review the private application-readiness package and two CV drafts delivered in conversation (public-safe outcome in [review log](tracking/CAREER_REVIEW_LOG.md#2026-12-03--verified-application-readiness-milestone)). Choose Sahab/Punez or both, confirm role interest, private location/schedule and technical selection feasibility, re-open current route before separately authorizing any application. Synapse/Dropp remain alternatives. Basalam stays reserve until trust and practical location gates pass. No submission/contact, private draft publication, new project assignment, canonical CV change or permanent hours change. Optional standalone learner checkpoint remains optional. No automatic capability or strategy promotion.**
+> **Review the private candidate-owned application/interview readiness pack (public-safe outcome in [review log](tracking/CAREER_REVIEW_LOG.md#2026-12-03--candidate-owned-application-and-interview-readiness)). Resolve private facts and Tehran attendance/schedule feasibility, including Punez's unresolved full-time header versus full-/part-time description. Candidate may attempt either standalone mock work sample, recording personal actions, assistance and outcomes; no result yet and not an application prerequisite. Recheck genuine route before separate authorization for any submission. Basalam remains reserve. No employer contact, private publication, AegisLab assignment, canonical CV, capability level or permanent hours change.** 
 
 ## 10. Next review triggers
 
