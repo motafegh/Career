@@ -132,3 +132,11 @@ APPLICATION TRACK — CONDITIONAL ONLY ON PRIVATE PRACTICAL FEASIBILITY
 ## 8. Next action
 
 Create a tailored public-safe application package and a canonical serious-vacancy record. Actual submission should occur only after private practical feasibility is confirmed.
+
+## 9. December 3 revalidation and bounded claim review
+
+[Employer careers index](https://join.basalam.com/) listed this role, and its linked [native job description and application form](https://join.basalam.com/influence-as/%DA%A9%D8%A7%D8%B1%D8%A2%D9%85%D9%88%D8%B2-product-builder/) rendered in the same research pass on 2026-12-03. The page invites candidates across levels including interns; its form requests identity, education, CV and skills. No posting date, deadline, location/work-mode confirmation, minimum years gate or successful submission is established by this view. The form was not filled or tested. Prior October Qom/onsite signal remains historical until confirmed. The employer index also lists a separate engineering internship; the Product Builder role is chosen because the immediate technical ownership gate is more proportionate to the December 3 capability evidence, not because engineering is rejected.
+
+Fit: professional transfer strong; bounded technical literacy credible; product KPI/OKR depth, formal agile-team experience, software-product analytics, mentorship structure and work-mode/compensation/availability remain unverified. No claim of professional software PM, independent Python/AI/security engineering or professional code review. See [R2 review](../2026-12-03_BOUNDED_PERSONAL_CAPABILITY_REVIEW.md). Prior fit language above is a dated assessment, not mastery proof.
+
+**Decision:** one review-ready tailored application, conditional on Ali confirming practical access, location/work mode and willingness to pursue product responsibilities. Employer listing/form verified; private feasibility not established. No submission, contact or account interaction. Use the existing [application package](../../market/2026-10-19_BASALAM_PRODUCT_BUILDER_APPLICATION_PACKAGE.md) refreshed for this review. No new job record or wider market-prevalence conclusion.
