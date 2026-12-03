@@ -2,7 +2,7 @@
 
 **Owner:** Ali Rajabi  
 **Status:** Sole owner of live Career position  
-**Last updated:** 2026-11-26 — overdue conversion cycle closed; portfolio facts reconciled; bounded Career and Portfolio Reconciliation Program active
+**Last updated:** 2026-12-03 — bounded R2 review completed; owner-selected project roles adopted; one application prepared for review
 **Update rule:** Change only after a material career event, formal review, or explicit durable Career decision
 
 ## 1. Current position
@@ -14,15 +14,15 @@
 | Public broad headline | **Junior Software Engineer \| Python, Data & Applied AI** |
 | Previous cycle | **2026-10-18 through 2026-11-17 — CLOSED; conversion objective unsuccessful on available record; strategic correction required** |
 | Current cycle | **No new execution cycle adopted. Interim reconciliation:** [November program](plans/2026-11-26_CAREER_AND_PORTFOLIO_RECONCILIATION_PROGRAM.md); successor at R9. |
-| Primary capability-building flagship | **UpgradePilot was the last approved primary route; AegisLab is owner-reactivated and a candidate for primary learning. Permanent role and allocation under R2/R3 review.** |
+| Primary hands-on learning | **AegisLab** — owner decision. **UpgradePilot** maintained portfolio project with bounded personal ownership practice. |
 | Project operating authority | Each project owns its own technical continuation, including `motafegh/UpgradePilot` and `motafegh/AegisLab`. |
 | Employability phase | **E3 — narrow responsibility-based calibration readiness established; broad readiness not established** |
 | E2 / positioning state | Repository-side correction materially complete; remaining GitHub UI/account work **incomplete and deferred**, to be addressed when materially useful |
 | Active market lane | **Iran only for current operating focus**; international routes remain deferred, not rejected |
 | New-discovery sources | **Jobinja + e-estekhdam + IranEstekhdam + JobVision** as current primary public discovery sources; direct Jabama careers retained as supplementary direct-employer watch |
-| Application state | Four October packages preserved; November 6 checks did not confirm open status. No confirmed submissions or employer feedback in Career; actual private outcomes unknown. November 5 Sahab lead and other leads require fresh verification. |
-| Workload | Green ceiling up to **24 focused hours/week** retained; expired cycle percentages not renewed. During bounded reconciliation, no second permanent personal flagship or new project; preserve meaningful personal work and application opportunity. Durable allocation at R3/R9. |
-| Next scheduled checkpoint | **2026-12-03 provisional reconciliation review** or earlier material decision/evidence. |
+| Application state | **Basalam Product Builder** employer careers listing/form reverified 2026-12-03; [review-ready package](market/2026-10-19_BASALAM_PRODUCT_BUILDER_APPLICATION_PACKAGE.md), practical feasibility and owner approval pending; not submitted. Other October/November leads require fresh verification. No confirmed employer feedback; private outcomes unknown. |
+| Workload | Existing safe ceiling retained; **permanent weekly hours and split open**. No second primary route; no reinstatement of expired percentages. |
+| Next scheduled checkpoint | December 3 interim review completed; next material owner decision: Basalam feasibility/review and R4 direction; allocation remains open. |
 
 ## 2. Cycle closeouts
 
@@ -53,6 +53,8 @@ Why not `Strong success`:
 The following conversion cycle is now closed. The active reconciliation is bounded to correcting material assumptions; real applications may proceed in parallel.
 
 ## 3. Capability / ownership interpretation
+
+[December 3 bounded R2 review](tracking/2026-12-03_BOUNDED_PERSONAL_CAPABILITY_REVIEW.md): no D-level promotion. Current guided personal socket/process/journal inspection, detector-case reasoning, reported hashing CLI exercise, and AI-output evaluation are supported at narrow scope; historical AegisLab learning before November 22 is not current prerequisite credit. UpgradePilot earlier narrow D2 retained with recency/transfer limits. Independent practical operation, modification, unfamiliar diagnosis, deployment, SQL and professional technical-team collaboration remain unestablished. Assistant-built code/tests and inference experiments are not personal execution. No new direct examination or local test rerun.
 
 Career continues to separate:
 
@@ -88,12 +90,12 @@ UpgradePilot project-local `D` learning labels are not Career D0–D5 levels.
 
 Capability authority remains `tracking/CAPABILITY_EVIDENCE_LEDGER.md`; update it only when a specific evidence-based reassessment changes a conclusion.
 
-## 4. Portfolio position relevant to Career — 2026-11-26
+## 4. Portfolio position relevant to Career — 2026-12-03
 
 The published project comparison and evidence limits are recorded in the [reconciliation program](plans/2026-11-26_CAREER_AND_PORTFOLIO_RECONCILIATION_PROGRAM.md). Project-local continuation stays in the respective repositories.
 
 - UpgradePilot has substantial implemented dependency-investigation/reporting behavior; independent usefulness and personal broad ownership remain unestablished.
-- AegisLab is active under the owner's November 22 evolution decision; early synthetic detection and experimental local AI are implemented, but live telemetry, useful semantic investigation and independent practical ownership remain open. Career primary/support classification is under review, not historical-only.
+- AegisLab is active under the owner's November 22 evolution decision; early synthetic detection and experimental local AI are implemented, but live telemetry, useful semantic investigation and independent practical ownership remain open. Owner selected it as primary hands-on learning on December 3. UpgradePilot remains maintained with bounded personal ownership practice; no permanent weekly hours.
 - JobHunter and Sentinel continue as applied-AI and specialized research/product assets. Their repository progress does not raise personal capability automatically.
 - EdgePilot is a personal early research project; projects-learning is existing learning infrastructure. No additional flagship is authorized by this factual reconciliation.
 
@@ -113,7 +115,9 @@ The published project comparison and evidence limits are recorded in the [reconc
 
 Titles remain secondary to responsibilities, mentorship, access and day-one ownership stretch.
 
-## 6. Historical market evidence — last refresh 2026-11-06
+## 6. Market evidence — targeted December 3 revalidation; prior broader refresh November 6
+
+**December 3:** [Basalam employer careers index](https://join.basalam.com/) and linked Product Builder JD/application form were retrieved. Existing [claim audit](tracking/research/2026-10-19_BASALAM_PRODUCT_BUILDER_INTERNSHIP_CLAIM_AUDIT.md), [job record](market/jobs/BASALAM_PRODUCT_BUILDER_INTERNSHIP.md) and [package](market/2026-10-19_BASALAM_PRODUCT_BUILDER_APPLICATION_PACKAGE.md) updated. No posting date or current work location/mode established. Private feasibility and owner approval remain pending. No contact or submission. This does not establish a broader current market picture; R6 remains open.
 
 **Latest dated revalidation:** `tracking/research/2026-11-06_IRAN_JOB_MARKET_REVALIDATION.md`.
 
@@ -167,7 +171,7 @@ The durable serious-vacancy layer is `market/jobs/`: application-track, serious-
 
 ## 7. Historical candidate priorities — fresh checks required
 
-**November 6 qualification:** The four APPLICATION_TRACK records below describe claim-bounded *prepared materials*, not verified currently open applications. Check native current/open status again before submitting. All other October roles need the same freshness discipline; Sahab Junior Python is a new LEAD_ONLY, not an admitted serious-job record.
+**December 3 qualification:** Basalam alone has reverified employer-page listing/form and is prepared for owner review, not submitted. Other October application materials retain the November 6 freshness limitation. Check native status again before any submission. All other October roles need the same freshness discipline; Sahab Junior Python is a new LEAD_ONLY, not an admitted serious-job record.
 
 ### Submission-ready application track
 
@@ -203,15 +207,11 @@ The durable serious-vacancy layer is `market/jobs/`: application-track, serious-
    - next: resolve private feasibility and submit if acceptable
 
 4. **Basalam / SalamPay — Product Builder Intern**
-   - professional-responsibility transfer: VERY STRONG
-   - product/problem-solving fit: VERY STRONG
-   - technical-literacy fit: STRONG / DEFENSIBLE
-   - broad independent implementation ownership is not the central public gate
-   - claim/fit audit: complete
-   - submission-ready public-safe tailored template: complete
-   - canonical job record exists
-   - current decision: **APPLICATION TRACK**, subject to private onsite/Qom feasibility
-   - next: resolve private practical feasibility and submit if acceptable
+   - employer listing and application form reverified December 3; no posting-date/current-location claim
+   - strong transferable responsibility fit, credible bounded technical literacy
+   - refreshed claim audit, package and job record
+   - decision: **REVIEW READY**, conditional on private feasibility and owner approval
+   - next: review package, confirm role interest, practical work location/mode, schedule and compensation; no contact or submission without separate authorization
 
 ### Native-JD resolution / active hold queue
 
@@ -270,14 +270,12 @@ No application is considered submitted until actually submitted and privately ev
 
 ## 9. Exact next Career action
 
-> **Execute R2 of the [Career and Portfolio Reconciliation Program](plans/2026-11-26_CAREER_AND_PORTFOLIO_RECONCILIATION_PROGRAM.md): reassess specific personal learning and ownership evidence across UpgradePilot and AegisLab with bounded checks, and inspect relevant JobHunter/Sentinel direction evidence without equating AI implementation to personal mastery. Then make the R3 portfolio/allocation decision. In parallel, actual feasible applications may proceed from freshly verified native vacancies; reconcile private outcomes if supplied. Do not activate a new execution cycle or final identity before the program's decision gates.**
+> **Review the single Basalam Product Builder package with the owner and resolve practical feasibility and interest before any separately authorized submission. R2 bounded evidence review is complete; R3 qualitative roles are adopted, permanent weekly hours intentionally open. Next Career decision is R4 long-term direction vs first-employment positioning, informed by R6 fresh market evidence; R5 defines compact learner-owned evidence and recall goals without taking over project learning. AegisLab remains primary hands-on learning; UpgradePilot maintained portfolio with bounded ownership practice. No level promotion or new execution cycle adopted.**
 
 ## 10. Next review triggers
 
-Return at the earliest of:
-
-- R2 personal evidence and R3 allocation decision;
-- meaningful application/screen/interview/rejection evidence;
-- material portfolio, workload, geography, role, or capability evidence;
-- **2026-12-03 provisional reconciliation review** (close or explicitly re-scope);
-- owner request.
+- Owner's Basalam review/feasibility decision (no submission or employer contact authorized).
+- R4 direction/identity and subsequent R5/R6 decisions; permanent weekly hours only by explicit owner decision.
+- Personally executed changed-case/diagnosis and delayed recall in AegisLab or bounded ownership case in UpgradePilot.
+- Material employer feedback, project, workload or capability evidence.
+- Owner request.
