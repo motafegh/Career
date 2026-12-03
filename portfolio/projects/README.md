@@ -6,10 +6,10 @@ This directory gives each portfolio project its own bounded Career area without 
 
 ## Current project areas
 
-- [`upgradepilot/`](upgradepilot/) — last approved primary flagship; personal allocation under review.
+- [`upgradepilot/`](upgradepilot/) — maintained engineering portfolio project with bounded personal ownership practice.
 - [`jobhunter/`](jobhunter/) — active AI-full-implementation applied-AI product, market-intelligence infrastructure, and portfolio asset; not a learning flagship or automatic capability evidence.
 - [`sentinel/`](sentinel/) — active AI-full-implementation ML/data/security research and portfolio asset; not a learning flagship or automatic current ML capability evidence.
-- [`aegislab/`](aegislab/) — reactivated Core v2 security-learning project; primary-learning candidate, formal role under review.
+- [`aegislab/`](aegislab/) — primary hands-on learning project under Core v2; capability evidence remains separately assessed.
 
 JobHunter still has its Career-side market-integration authority under [`../../market/jobhunter/`](../../market/jobhunter/). Its presence here records its additional portfolio role and does not transfer market authority into the portfolio area.
 
